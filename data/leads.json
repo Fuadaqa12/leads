@@ -14,7 +14,47 @@
    "reviews": 102,
    "maps": "https://maps.google.com/?cid=1588905711057354202&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.40571,
+    49.875861
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Nərimanov",
+   "near": "Beauty Palace anti-age clinic",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
   },
   "ChIJ3UOxcqV9MEARDpA2Pi-YSCc": {
    "id": "ChIJ3UOxcqV9MEARDpA2Pi-YSCc",
@@ -140,7 +180,15 @@
    "reviews": 317,
    "maps": "https://maps.google.com/?cid=14165140985065970551&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.382994,
+    49.877246
+   ],
+   "district": "Xətai",
+   "near": "Kaspi Liseyi",
+   "amen": [],
+   "enriched": true
   },
   "ChIJgSLFvGp9MEARPeREgYkfE9o": {
    "id": "ChIJgSLFvGp9MEARPeREgYkfE9o",
@@ -1755,7 +1803,17 @@
    "reviews": 11,
    "maps": "https://maps.google.com/?cid=889174782889174948&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.390901,
+    49.887993
+   ],
+   "district": "Nizami rayonu",
+   "near": "Nurgun Motors - Nissan Azerbaijan Babek",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
   },
   "ChIJH-EuqQJjMEAR6fWyB75of3A": {
    "id": "ChIJH-EuqQJjMEAR6fWyB75of3A",
@@ -2166,7 +2224,17 @@
    "reviews": 6,
    "maps": "https://maps.google.com/?cid=5491890803850328254&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.423287,
+    49.846583
+   ],
+   "district": "Бинагадинский район",
+   "near": "Zəngilan rayon 4N-li tam orta məktəb",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
   },
   "ChIJz_IrgcJ9MEARN7tM32hB9iY": {
    "id": "ChIJz_IrgcJ9MEARN7tM32hB9iY",
@@ -2238,7 +2306,47 @@
    "reviews": 46,
    "maps": "https://maps.google.com/?cid=6824885530977888268&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.39712,
+    49.801475
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Yasamal",
+   "near": "52 Saylı tam orta məktəb",
+   "amen": [
+    "wheelchair"
+   ],
+   "enriched": true
   },
   "ChIJxTQpAzGLMEAROQXV4dS3Cqo": {
    "id": "ChIJxTQpAzGLMEAROQXV4dS3Cqo",
@@ -2380,7 +2488,47 @@
    "reviews": 1,
    "maps": "https://maps.google.com/?cid=526784077217843577&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.413742,
+    49.767206
+   ],
+   "hours": [
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ]
+   ],
+   "district": "Бинагадинский район",
+   "near": "Xocahəsən Stadionu",
+   "amen": [
+    "parking"
+   ],
+   "enriched": true
   },
   "ChIJr2ueYJqHMEARvyEajwYZ4r0": {
    "id": "ChIJr2ueYJqHMEARvyEajwYZ4r0",
@@ -2530,7 +2678,45 @@
    "reviews": 8,
    "maps": "https://maps.google.com/?cid=16132409276434982047&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.427507,
+    49.871446
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Binəqədi",
+   "near": "Bərk Community/Studio",
+   "amen": [],
+   "enriched": true
   },
   "ChIJu2LtagBjMEAR3UbaGtAP-2k": {
    "id": "ChIJu2LtagBjMEAR3UbaGtAP-2k",
@@ -2670,7 +2856,45 @@
    "reviews": 1,
    "maps": "https://maps.google.com/?cid=1022412310922310359&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "Instagram",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.390563,
+    49.795312
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Ясамал",
+   "near": "\"Оба\" (Печь) маркет",
+   "amen": [],
+   "enriched": true
   },
   "ChIJNR7ZR6eHMEARCOQTzum_ihg": {
    "id": "ChIJNR7ZR6eHMEARCOQTzum_ihg",
@@ -2797,7 +3021,45 @@
    "reviews": 0,
    "maps": "https://maps.google.com/?cid=4463009581348456560&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.469051,
+    49.839559
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Binəqədi",
+   "near": "335 nömrəli tam orta məktəb",
+   "amen": [],
+   "enriched": true
   },
   "ChIJ66b4ag99MEARn_ZU4uWqhKU": {
    "id": "ChIJ66b4ag99MEARn_ZU4uWqhKU",
@@ -2885,7 +3147,45 @@
    "reviews": 21,
    "maps": "https://maps.google.com/?cid=7515080447929936537&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.390351,
+    49.913613
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Xətai",
+   "near": "Пивной завод \"НЗС\"",
+   "amen": [],
+   "enriched": true
   },
   "ChIJV3OwdrtlMEARtCHhYCf6sFA": {
    "id": "ChIJV3OwdrtlMEARtCHhYCf6sFA",
@@ -3268,7 +3568,47 @@
    "reviews": 20,
    "maps": "https://maps.google.com/?cid=8437622847138996280&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.412643,
+    49.847165
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Nərimanov",
+   "near": "İstanbul NS Klinika",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
   },
   "ChIJf1_hsmWHMEARVXR3hj8oLdA": {
    "id": "ChIJf1_hsmWHMEARVXR3hj8oLdA",
@@ -3284,7 +3624,49 @@
    "reviews": 68,
    "maps": "https://maps.google.com/?cid=15000690187145016405&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.394353,
+    49.799162
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Yasamal",
+   "near": "52 Saylı tam orta məktəb",
+   "amen": [
+    "card",
+    "parking",
+    "wheelchair"
+   ],
+   "enriched": true
   },
   "ChIJ5Ug1Z6h9MEARWKnRM78Dmrc": {
    "id": "ChIJ5Ug1Z6h9MEARWKnRM78Dmrc",
@@ -3300,7 +3682,29 @@
    "reviews": 8,
    "maps": "https://maps.google.com/?cid=13229890975097268568&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.377087,
+    49.849723
+   ],
+   "hours": [
+    [
+     0,
+     8640
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "district": "Nəsimi",
+   "near": "Азербайджанский Государственный Университет Нефти И Промышленности",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
   },
   "ChIJhWOKg899MEARo_maZM-KexA": {
    "id": "ChIJhWOKg899MEARo_maZM-KexA",
@@ -3316,7 +3720,47 @@
    "reviews": 19,
    "maps": "https://maps.google.com/?cid=1187695550092999075&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.365596,
+    49.82051
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Yasamal",
+   "near": "20 nömrəli məktəb-lisey, A. Hüseynzadə adına",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
   },
   "ChIJqRzKTFl9MEARUYmkWLeMoZU": {
    "id": "ChIJqRzKTFl9MEARUYmkWLeMoZU",
@@ -3442,7 +3886,54 @@
    "reviews": 278,
    "maps": "https://maps.google.com/?cid=12289370730719327727&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.376193,
+    49.861214
+   ],
+   "hours": [
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ]
+   ],
+   "district": "Nəsimi",
+   "near": "Парк Порт Баку",
+   "amen": [
+    "card",
+    "parking",
+    "takeout",
+    "terrace",
+    "kids",
+    "reserve",
+    "breakfast",
+    "wheelchair"
+   ],
+   "enriched": true
   },
   "ChIJpwWt_LR68kIRvTZiTK6wYps": {
    "id": "ChIJpwWt_LR68kIRvTZiTK6wYps",
@@ -4036,7 +4527,48 @@
    "reviews": 13,
    "maps": "https://maps.google.com/?cid=6049614310783094666&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "Facebook",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.398943,
+    49.874694
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Nərimanov",
+   "near": "Bakı Uşaq Bərpa Mərkəzi",
+   "amen": [
+    "card",
+    "takeout"
+   ],
+   "enriched": true
   },
   "ChIJsd0PYMJ9MEARAzO9INL3Y8A": {
    "id": "ChIJsd0PYMJ9MEARAzO9INL3Y8A",
@@ -4167,7 +4699,47 @@
    "reviews": 21,
    "maps": "https://maps.google.com/?cid=7514842018207466598&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.418856,
+    49.872582
+   ],
+   "hours": [
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ]
+   ],
+   "district": "Nərimanov",
+   "near": "ShansPark",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
   },
   "ChIJdWo2f8p9MEARYriNWs-vNiw": {
    "id": "ChIJdWo2f8p9MEARYriNWs-vNiw",
@@ -4315,7 +4887,48 @@
    "reviews": 207,
    "maps": "https://maps.google.com/?cid=12686962514721591746&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.388217,
+    49.889232
+   ],
+   "hours": [
+    [],
+    [
+     540,
+     1260
+    ],
+    [
+     540,
+     1260
+    ],
+    [
+     540,
+     1260
+    ],
+    [
+     540,
+     1260
+    ],
+    [
+     540,
+     1260
+    ],
+    [
+     540,
+     1260
+    ]
+   ],
+   "district": "Xətai",
+   "near": "City Park Mall",
+   "amen": [
+    "card",
+    "parking",
+    "delivery",
+    "takeout",
+    "breakfast"
+   ],
+   "enriched": true
   },
   "ChIJd-ACPwB9MEARBFgqr4IIprk": {
    "id": "ChIJd-ACPwB9MEARBFgqr4IIprk",
@@ -5260,7 +5873,48 @@
    "reviews": 97,
    "maps": "https://maps.google.com/?cid=17404275695017230427&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.376449,
+    49.862426
+   ],
+   "hours": [
+    [
+     300,
+     1380
+    ],
+    [
+     300,
+     1380
+    ],
+    [
+     300,
+     1380
+    ],
+    [
+     300,
+     1380
+    ],
+    [
+     300,
+     1380
+    ],
+    [
+     300,
+     1380
+    ],
+    [
+     300,
+     1380
+    ]
+   ],
+   "district": "Nəsimi",
+   "near": "BP Xazar Centre Azerbaijan",
+   "amen": [
+    "card",
+    "wheelchair"
+   ],
+   "enriched": true
   },
   "ChIJxeDRbQd9MEARCKDKm4Ako4Q": {
    "id": "ChIJxeDRbQd9MEARCKDKm4Ako4Q",
@@ -5276,7 +5930,45 @@
    "reviews": 60,
    "maps": "https://maps.google.com/?cid=9557522968998486024&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.377064,
+    49.85509
+   ],
+   "hours": [
+    [
+     450,
+     1320
+    ],
+    [
+     450,
+     1320
+    ],
+    [
+     450,
+     1320
+    ],
+    [
+     450,
+     1320
+    ],
+    [
+     450,
+     1320
+    ],
+    [
+     450,
+     1320
+    ],
+    [
+     540,
+     1020
+    ]
+   ],
+   "district": "",
+   "near": "Парк Самеда Вургуна",
+   "amen": [],
+   "enriched": true
   },
   "ChIJ7xhViuCHMEARJfj_Ofyocuk": {
    "id": "ChIJ7xhViuCHMEARJfj_Ofyocuk",
@@ -5292,7 +5984,42 @@
    "reviews": 17,
    "maps": "https://maps.google.com/?cid=16821693359440525349&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.423981,
+    49.843819
+   ],
+   "hours": [
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    []
+   ],
+   "district": "Бинагадинский район",
+   "near": "Азербайджанская программа Анатолийского университета",
+   "amen": [],
+   "enriched": true
   },
   "ChIJAaaVxINkMEARvxYjNi7f2QU": {
    "id": "ChIJAaaVxINkMEARvxYjNi7f2QU",
@@ -5308,7 +6035,48 @@
    "reviews": 306,
    "maps": "https://maps.google.com/?cid=421613429705610943&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "Instagram",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.381872,
+    49.984923
+   ],
+   "hours": [
+    [
+     540,
+     1440
+    ],
+    [
+     420,
+     1440
+    ],
+    [
+     420,
+     1440
+    ],
+    [
+     420,
+     1440
+    ],
+    [
+     420,
+     1440
+    ],
+    [
+     420,
+     1440
+    ],
+    [
+     420,
+     1440
+    ]
+   ],
+   "district": "Suraxanı",
+   "near": "Oba Market",
+   "amen": [
+    "card",
+    "kids"
+   ],
+   "enriched": true
   },
   "ChIJRze_oiJjMEARBr9lIp1sMxQ": {
    "id": "ChIJRze_oiJjMEARBr9lIp1sMxQ",
@@ -5655,7 +6423,48 @@
    "reviews": 19,
    "maps": "https://maps.google.com/?cid=2337447220698106072&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.393513,
+    49.820173
+   ],
+   "hours": [
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ]
+   ],
+   "district": "Yasamal",
+   "near": "Кафкас Баку Сити Хотел & Резиденсес",
+   "amen": [
+    "card",
+    "delivery"
+   ],
+   "enriched": true
   },
   "ChIJDeMFOJ99MEARRcYnG0eZR64": {
    "id": "ChIJDeMFOJ99MEARRcYnG0eZR64",
@@ -5671,7 +6480,48 @@
    "reviews": 1,
    "maps": "https://maps.google.com/?cid=12558174616623236677&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "Instagram",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.387965,
+    49.843624
+   ],
+   "hours": [
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ]
+   ],
+   "district": "Nəsimi",
+   "near": "Can Klinik",
+   "amen": [
+    "card",
+    "delivery"
+   ],
+   "enriched": true
   },
   "ChIJS-cXRAB9MEAR6t1jYmFTNaM": {
    "id": "ChIJS-cXRAB9MEAR6t1jYmFTNaM",
@@ -6191,7 +7041,47 @@
    "reviews": 0,
    "maps": "https://maps.google.com/?cid=10248291491624529031&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.378462,
+    49.829342
+   ],
+   "hours": [
+    [
+     630,
+     1290
+    ],
+    [
+     630,
+     1290
+    ],
+    [
+     630,
+     1290
+    ],
+    [
+     630,
+     1290
+    ],
+    [
+     630,
+     1290
+    ],
+    [
+     630,
+     1290
+    ],
+    [
+     630,
+     1290
+    ]
+   ],
+   "district": "Yasamal",
+   "near": "N.Tusi adına Gimnaziya",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
   },
   "ChIJtyNSewB9MEARCuQOBxAEaWM": {
    "id": "ChIJtyNSewB9MEARCuQOBxAEaWM",
@@ -6261,7 +7151,45 @@
    "reviews": 12,
    "maps": "https://maps.google.com/?cid=4329126777298551506&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.390125,
+    49.822864
+   ],
+   "hours": [
+    [
+     600,
+     1380
+    ],
+    [
+     600,
+     1380
+    ],
+    [
+     600,
+     1380
+    ],
+    [
+     600,
+     1380
+    ],
+    [
+     600,
+     1380
+    ],
+    [
+     600,
+     1380
+    ],
+    [
+     600,
+     1380
+    ]
+   ],
+   "district": "Yasamal",
+   "near": "Кафедральный Собор Жен Мироносиц",
+   "amen": [],
+   "enriched": true
   },
   "ChIJe-e-PABjMEARrZMBMSaF7Qk": {
    "id": "ChIJe-e-PABjMEARrZMBMSaF7Qk",
@@ -6277,7 +7205,45 @@
    "reviews": 2,
    "maps": "https://maps.google.com/?cid=715374314899215277&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.401766,
+    49.879403
+   ],
+   "hours": [
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     600,
+     1140
+    ]
+   ],
+   "district": "Nərimanov",
+   "near": "Bakı Uşaq Bərpa Mərkəzi",
+   "amen": [],
+   "enriched": true
   },
   "ChIJSwY_Fzp9MEARPIqiZbYVgrw": {
    "id": "ChIJSwY_Fzp9MEARPIqiZbYVgrw",
@@ -6347,7 +7313,47 @@
    "reviews": 1,
    "maps": "https://maps.google.com/?cid=18139725414685363259&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.374969,
+    49.833256
+   ],
+   "hours": [
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ]
+   ],
+   "district": "Yasamal",
+   "near": "Университет Хазар",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
   },
   "ChIJFWJDZo19MEARUmdXsF6gNKs": {
    "id": "ChIJFWJDZo19MEARUmdXsF6gNKs",
@@ -6421,7 +7427,47 @@
    "reviews": 232,
    "maps": "https://maps.google.com/?cid=2707684487356843615&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "Facebook",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.360169,
+    50.073976
+   ],
+   "hours": [
+    [
+     540,
+     1320
+    ],
+    [
+     540,
+     1320
+    ],
+    [
+     540,
+     1320
+    ],
+    [
+     540,
+     1320
+    ],
+    [
+     540,
+     1320
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1320
+    ]
+   ],
+   "district": "Suraxanı",
+   "near": "Hövsan Mall",
+   "amen": [
+    "parking"
+   ],
+   "enriched": true
   },
   "ChIJtXIj2s59MEARhlOwtPOoIZo": {
    "id": "ChIJtXIj2s59MEARhlOwtPOoIZo",
@@ -6824,7 +7870,45 @@
    "reviews": 1,
    "maps": "https://maps.google.com/?cid=9247894673067147165&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.388166,
+    49.803377
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Ясамал",
+   "near": "Торговый центр \"Баку Молл\"",
+   "amen": [],
+   "enriched": true
   },
   "ChIJw6lRWAKFMEARnQLopI0aLkA": {
    "id": "ChIJw6lRWAKFMEARnQLopI0aLkA",
@@ -6840,7 +7924,45 @@
    "reviews": 2,
    "maps": "https://maps.google.com/?cid=4624663063015457437&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.463643,
+    49.72442
+   ],
+   "hours": [
+    [
+     540,
+     1320
+    ],
+    [
+     540,
+     1320
+    ],
+    [
+     540,
+     1320
+    ],
+    [
+     540,
+     1320
+    ],
+    [
+     540,
+     1320
+    ],
+    [
+     540,
+     1320
+    ],
+    [
+     540,
+     1320
+    ]
+   ],
+   "district": "",
+   "near": "Bravo",
+   "amen": [],
+   "enriched": true
   },
   "ChIJX8M4L9h9MEARlJUTkgkNHtQ": {
    "id": "ChIJX8M4L9h9MEARlJUTkgkNHtQ",
@@ -7025,7 +8147,47 @@
    "reviews": 1,
    "maps": "https://maps.google.com/?cid=17288431740148014449&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.443476,
+    49.951128
+   ],
+   "hours": [
+    [
+     660,
+     1320
+    ],
+    [
+     660,
+     1320
+    ],
+    [
+     660,
+     1320
+    ],
+    [
+     660,
+     1320
+    ],
+    [
+     660,
+     1320
+    ],
+    [
+     660,
+     1320
+    ],
+    [
+     660,
+     1320
+    ]
+   ],
+   "district": "Sabunçu",
+   "near": "Sabunchu Hospital",
+   "amen": [
+    "parking"
+   ],
+   "enriched": true
   },
   "ChIJ_zwCuqF9MEARTOiwSd4inD4": {
    "id": "ChIJ_zwCuqF9MEARTOiwSd4inD4",
@@ -7098,7 +8260,45 @@
    "reviews": 1,
    "maps": "https://maps.google.com/?cid=4656717367261592649&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.440997,
+    49.840584
+   ],
+   "hours": [
+    [
+     480,
+     1320
+    ],
+    [
+     480,
+     1320
+    ],
+    [
+     480,
+     1320
+    ],
+    [
+     480,
+     1320
+    ],
+    [
+     480,
+     1320
+    ],
+    [
+     480,
+     1320
+    ],
+    [
+     480,
+     1320
+    ]
+   ],
+   "district": "Binəqədi",
+   "near": "Baksol yolu",
+   "amen": [],
+   "enriched": true
   },
   "ChIJb2tOeQB9MEARdz4oc21ZxJ4": {
    "id": "ChIJb2tOeQB9MEARdz4oc21ZxJ4",
@@ -7162,7 +8362,45 @@
    "reviews": 79,
    "maps": "https://maps.google.com/?cid=5949359919653283154&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.371929,
+    49.836757
+   ],
+   "hours": [
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ]
+   ],
+   "district": "Sabayil",
+   "near": "\"Наргиз\" торговый центр",
+   "amen": [],
+   "enriched": true
   },
   "ChIJrdiW4xd9MEARYicjEk_9r0Y": {
    "id": "ChIJrdiW4xd9MEARYicjEk_9r0Y",
@@ -7342,7 +8580,45 @@
    "reviews": 34,
    "maps": "https://maps.google.com/?cid=8979876655746718088&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.38833,
+    49.843006
+   ],
+   "hours": [
+    [
+     540,
+     1140
+    ],
+    [
+     660,
+     1140
+    ],
+    [
+     660,
+     1140
+    ],
+    [
+     660,
+     1140
+    ],
+    [
+     660,
+     1140
+    ],
+    [
+     660,
+     1140
+    ],
+    [
+     660,
+     1020
+    ]
+   ],
+   "district": "Nəsimi",
+   "near": "Can Klinik",
+   "amen": [],
+   "enriched": true
   },
   "ChIJhdLHq919MEAR6pTq5maA8TY": {
    "id": "ChIJhdLHq919MEAR6pTq5maA8TY",
@@ -7638,7 +8914,39 @@
    "reviews": 59,
    "maps": "https://maps.google.com/?cid=6634426889304378310&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.375906,
+    49.953209
+   ],
+   "hours": [
+    [],
+    [],
+    [
+     660,
+     1140
+    ],
+    [
+     660,
+     1140
+    ],
+    [
+     660,
+     1140
+    ],
+    [
+     660,
+     1140
+    ],
+    [
+     660,
+     1140
+    ]
+   ],
+   "district": "Xətai",
+   "near": "Ази Асланов",
+   "amen": [],
+   "enriched": true
   },
   "ChIJC3w1svViMEARlYVyrL8_Ja4": {
    "id": "ChIJC3w1svViMEARlYVyrL8_Ja4",
@@ -7654,7 +8962,45 @@
    "reviews": 56,
    "maps": "https://maps.google.com/?cid=12548506029202245013&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.4181,
+    49.929663
+   ],
+   "hours": [
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ]
+   ],
+   "district": "Nizami rayonu",
+   "near": "School #32",
+   "amen": [],
+   "enriched": true
   },
   "ChIJGzvzDwBjMEARFSDO1C3M4Nc": {
    "id": "ChIJGzvzDwBjMEARFSDO1C3M4Nc",
@@ -8214,7 +9560,47 @@
    "reviews": 1,
    "maps": "https://maps.google.com/?cid=11895432643203481173&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.411938,
+    49.934687
+   ],
+   "hours": [
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ]
+   ],
+   "district": "Низаминский район",
+   "near": "Университет Хазар",
+   "amen": [
+    "parking"
+   ],
+   "enriched": true
   },
   "ChIJVfFvSIx9MEAR3tKYZaGzr1g": {
    "id": "ChIJVfFvSIx9MEAR3tKYZaGzr1g",
@@ -8378,7 +9764,45 @@
    "reviews": 1,
    "maps": "https://maps.google.com/?cid=16074315402520436733&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.400479,
+    49.851267
+   ],
+   "hours": [
+    [
+     720,
+     1410
+    ],
+    [
+     720,
+     1410
+    ],
+    [
+     720,
+     1410
+    ],
+    [
+     720,
+     1410
+    ],
+    [
+     720,
+     1410
+    ],
+    [
+     720,
+     1410
+    ],
+    [
+     720,
+     1410
+    ]
+   ],
+   "district": "Nərimanov",
+   "near": "Гянджлик",
+   "amen": [],
+   "enriched": true
   },
   "ChIJOcZqs6aHMEARvwAegWmShmI": {
    "id": "ChIJOcZqs6aHMEARvwAegWmShmI",
@@ -9147,7 +10571,48 @@
    "reviews": 1,
    "maps": "https://maps.google.com/?cid=17264470774340358150&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "site": "нет",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "loc": [
+    40.377507,
+    49.850547
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Nasimi",
+   "near": "The Landmark Hotel Baku",
+   "amen": [
+    "delivery",
+    "takeout"
+   ],
+   "enriched": true
   },
   "ChIJWyHLeW19MEARDX67YitD6hg": {
    "id": "ChIJWyHLeW19MEARDX67YitD6hg",
@@ -168523,9 +169988,211 @@
     "card"
    ],
    "enriched": true
+  },
+  "ChIJJ1MoEgV9MEARCunjVUMBZg8": {
+   "id": "ChIJJ1MoEgV9MEARCunjVUMBZg8",
+   "name": "Bouquet Flowers",
+   "slug": "bouquet-flowers-eaa1",
+   "query": "цветочный магазин",
+   "city": "Bakı",
+   "category": "Цветочный магазин",
+   "phone": "+994 50 680 08 00",
+   "wa": "994506800800",
+   "address": "Parliament Prospekti 52e Baku AZ, 1073, Bak 1073 Azərbaycan Prospekti, Bakı, Азербайджан",
+   "rating": 4.4,
+   "reviews": 90,
+   "maps": "https://maps.google.com/?cid=1109575746908842250&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-11-29",
+   "loc": [
+    40.363747,
+    49.820381
+   ],
+   "hours": [
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ]
+   ],
+   "district": "Yasamal",
+   "near": "20 nömrəli məktəb-lisey, A. Hüseynzadə adına",
+   "amen": [
+    "card",
+    "delivery",
+    "wheelchair"
+   ],
+   "enriched": true
+  },
+  "ChIJm_bbDgCJMEARWMJbvCV7EjU": {
+   "id": "ChIJm_bbDgCJMEARWMJbvCV7EjU",
+   "name": "PREMIUM MEBEL",
+   "slug": "premium-mebel-505a",
+   "query": "мебель на заказ",
+   "city": "Bakı",
+   "category": "Производитель",
+   "phone": "",
+   "wa": "",
+   "address": "CRXX+RJ, Баку, Азербайджан",
+   "rating": 5,
+   "reviews": 5,
+   "maps": "https://maps.google.com/?cid=3824254435595108952&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-11-29",
+   "loc": [
+    40.449562,
+    49.849063
+   ],
+   "district": "",
+   "near": "Zəngəzur Hamamın arxası",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJ1VT7AI9_MEARZfTrdGverpE": {
+   "id": "ChIJ1VT7AI9_MEARZfTrdGverpE",
+   "name": "Deko Mebel",
+   "slug": "deko-mebel-fcd3",
+   "query": "мебель на заказ",
+   "city": "Bakı",
+   "category": "Магазин мебели",
+   "phone": "+994 50 999 11 14",
+   "wa": "994509991114",
+   "address": "8RR6+J3W, Badamdar şossesi, Bakı, Азербайджан",
+   "rating": 4.3,
+   "reviews": 6,
+   "maps": "https://maps.google.com/?cid=10497572334551692389&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-11-29",
+   "loc": [
+    40.341616,
+    49.810208
+   ],
+   "hours": [
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    []
+   ],
+   "district": "Səbail",
+   "near": "Bazarstore Badamdar",
+   "amen": [
+    "card",
+    "delivery"
+   ],
+   "enriched": true
+  },
+  "ChIJd82sbux9MEAR5Cl8rKyXnxQ": {
+   "id": "ChIJd82sbux9MEAR5Cl8rKyXnxQ",
+   "name": "Mama Meri",
+   "slug": "mama-meri-69f2",
+   "query": "доставка еды",
+   "city": "Bakı",
+   "category": "Ресторан восточноевропейской кухни",
+   "phone": "+994 50 508 87 99",
+   "wa": "994505088799",
+   "address": "4 a Həsənoğlu, Bakı 1033, Азербайджан",
+   "rating": 4.5,
+   "reviews": 445,
+   "maps": "https://maps.google.com/?cid=1486073169939540452&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Instagram",
+   "site_url": "https://www.instagram.com/mamameri.restaurant/?hl=en",
+   "added": "2026-11-29",
+   "loc": [
+    40.396813,
+    49.870313
+   ],
+   "hours": [
+    [
+     585,
+     1500
+    ],
+    [
+     585,
+     1500
+    ],
+    [
+     585,
+     1500
+    ],
+    [
+     585,
+     1500
+    ],
+    [
+     585,
+     1500
+    ],
+    [
+     585,
+     1500
+    ],
+    [
+     585,
+     1500
+    ]
+   ],
+   "district": "Nərimanov",
+   "near": "Центр Гейдара Алиева",
+   "amen": [
+    "card",
+    "parking",
+    "takeout",
+    "kids",
+    "reserve",
+    "breakfast",
+    "wheelchair"
+   ],
+   "enriched": true
   }
  },
- "cursor": 10,
+ "cursor": 20,
  "hunt_cursor": 164,
  "nearby_cursor": 586
 }
