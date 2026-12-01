@@ -177121,9 +177121,208 @@
    "near": "Araz Binəqədi-5",
    "amen": [],
    "enriched": true
+  },
+  "ChIJj7DyYQB9MEAR-AxkuxDsiTw": {
+   "id": "ChIJj7DyYQB9MEAR-AxkuxDsiTw",
+   "name": "Yuza Fitness Studio",
+   "slug": "yuza-fitness-studio-b1b6",
+   "query": "фитнес клуб",
+   "city": "Bakı",
+   "category": "Фитнес-клуб",
+   "phone": "+994 51 655 98 61",
+   "wa": "994516559861",
+   "address": "77D Ceyhun Hacibeyli, Bakı, Азербайджан",
+   "rating": 5,
+   "reviews": 1,
+   "maps": "https://maps.google.com/?cid=4362277270692564216&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-01",
+   "loc": [
+    40.389732,
+    49.846678
+   ],
+   "district": "Nərimanov",
+   "near": "Парк \"Деде Горгуд\"",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJVZm-2gB9MEARkgUR2oYGEkg": {
+   "id": "ChIJVZm-2gB9MEARkgUR2oYGEkg",
+   "name": "Lux Kitchens",
+   "slug": "lux-kitchens-38e7",
+   "query": "мебель на заказ",
+   "city": "Bakı",
+   "category": "Магазин мебели",
+   "phone": "+994 12 599 05 95",
+   "wa": "",
+   "address": "U.Hajibeyli street 62, AZ1000, Baku, Azerbaijan, Bakı 1000, Азербайджан",
+   "rating": 3.7,
+   "reviews": 3,
+   "maps": "https://maps.google.com/?cid=5193220496565536146&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-01",
+   "loc": [
+    40.376389,
+    49.858713
+   ],
+   "hours": [
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ]
+   ],
+   "district": "Nəsimi",
+   "near": "Гостиница \"Holiday Inn\"",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJER3nCwB9MEARFgBHU2Us2Ys": {
+   "id": "ChIJER3nCwB9MEARFgBHU2Us2Ys",
+   "name": "Nuraliyev Studio",
+   "slug": "nuraliyev-studio-4aed",
+   "query": "фотостудия",
+   "city": "Bakı",
+   "category": "Услуги",
+   "phone": "+994 55 530 45 41",
+   "wa": "994555304541",
+   "address": "85 Şamil Əzizbəyov, Bakı 1009, Азербайджан",
+   "rating": 4,
+   "reviews": 4,
+   "maps": "https://maps.google.com/?cid=10077134454918676502&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Instagram",
+   "site_url": "https://www.instagram.com/nuraliyevstudio.az?igsh=c3lwYWFzNzNsNWNk&utm_source=qr",
+   "added": "2026-12-01",
+   "loc": [
+    40.378132,
+    49.833768
+   ],
+   "hours": [
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1260
+    ],
+    [
+     600,
+     1260
+    ]
+   ],
+   "district": "Nəsimi",
+   "near": "N.Tusi adına Gimnaziya",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJ3WjatnhjMEARUTnzSMmgWs4": {
+   "id": "ChIJ3WjatnhjMEARUTnzSMmgWs4",
+   "name": "Xan Doner Bakixanov",
+   "slug": "xan-doner-bakixanov-abf3",
+   "query": "доставка еды",
+   "city": "Bakı",
+   "category": "Фастфуд",
+   "phone": "+994 55 308 08 44",
+   "wa": "994553080844",
+   "address": "Баку, Азербайджан",
+   "rating": 3.4,
+   "reviews": 8,
+   "maps": "https://maps.google.com/?cid=14869373906089883985&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-01",
+   "loc": [
+    40.4226,
+    49.961474
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Сабунчи",
+   "near": "Orta məktəb №107",
+   "amen": [
+    "parking",
+    "delivery",
+    "takeout",
+    "kids"
+   ],
+   "enriched": true
   }
  },
- "cursor": 10,
+ "cursor": 20,
  "hunt_cursor": 218,
  "nearby_cursor": 746
 }
