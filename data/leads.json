@@ -179506,9 +179506,481 @@
    "near": "SOCAR yanacaq doldurma məntəqəsi",
    "amen": [],
    "enriched": true
+  },
+  "ChIJtV5gZbd_MEARY0bZLPKbACQ": {
+   "id": "ChIJtV5gZbd_MEARY0bZLPKbACQ",
+   "name": "Barbershop",
+   "slug": "barbershop-63db",
+   "query": "барбершоп",
+   "city": "Bakı",
+   "category": "Парикмахерская",
+   "phone": "+994 50 440 26 40",
+   "wa": "994504402640",
+   "address": "Bibiheybət yolu, Bakı 1017, Азербайджан",
+   "rating": 5,
+   "reviews": 3,
+   "maps": "https://maps.google.com/?cid=2594244849802233443&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-03",
+   "loc": [
+    40.337593,
+    49.829932
+   ],
+   "hours": [
+    [
+     480,
+     1440
+    ],
+    [
+     480,
+     1440
+    ],
+    [
+     480,
+     1440
+    ],
+    [
+     480,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     480,
+     1440
+    ],
+    [
+     480,
+     1440
+    ]
+   ],
+   "district": "Səbail",
+   "near": "LANDAU School - Bayil Campus",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJ44zzdkl9MEAR92yon83iyB0": {
+   "id": "ChIJ44zzdkl9MEAR92yon83iyB0",
+   "name": "Barber shop",
+   "slug": "barber-shop-f718",
+   "query": "барбершоп",
+   "city": "Bakı",
+   "category": "Парикмахерская",
+   "phone": "+994 50 444 33 30",
+   "wa": "994504443330",
+   "address": "21 Yahya Bakuvi St, Baku 1069, Азербайджан",
+   "rating": 5,
+   "reviews": 7,
+   "maps": "https://maps.google.com/?cid=2146214595216829687&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-03",
+   "loc": [
+    40.395031,
+    49.85721
+   ],
+   "hours": [
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ]
+   ],
+   "district": "Narimanov",
+   "near": "Azerbaijan University of Languages - 2nd and 3rd corpuses",
+   "amen": [
+    "kids"
+   ],
+   "enriched": true
+  },
+  "ChIJ9f3m8bh9MEARCk_46dKR_Wk": {
+   "id": "ChIJ9f3m8bh9MEARCk_46dKR_Wk",
+   "name": "Universal Razval",
+   "slug": "universal-razval-cc0f",
+   "query": "автосервис",
+   "city": "Bakı",
+   "category": "Ремонт и обслуживание автомобилей",
+   "phone": "+994 55 688 75 68",
+   "wa": "994556887568",
+   "address": "9VWG+6VM, Aleksey Çernyayevski, Bakı, Азербайджан",
+   "rating": 5,
+   "reviews": 1,
+   "maps": "https://maps.google.com/?cid=7637420878144753418&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-03",
+   "loc": [
+    40.395587,
+    49.877159
+   ],
+   "hours": [
+    [
+     480,
+     1320
+    ],
+    [
+     480,
+     1320
+    ],
+    [
+     480,
+     1320
+    ],
+    [
+     480,
+     1320
+    ],
+    [
+     480,
+     1320
+    ],
+    [
+     480,
+     1320
+    ],
+    [
+     480,
+     1320
+    ]
+   ],
+   "district": "Nərimanov",
+   "near": "291 sayli lisey",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJbb4zFwBjMEARF-zek47bCXw": {
+   "id": "ChIJbb4zFwBjMEARF-zek47bCXw",
+   "name": "Bakı Avto Servis",
+   "slug": "baki-avto-servis-6c29",
+   "query": "автосервис",
+   "city": "Bakı",
+   "category": "Ремонт и обслуживание автомобилей",
+   "phone": "",
+   "wa": "",
+   "address": "2591 Məmmədəli Şərifli, Bakı, Азербайджан",
+   "rating": 5,
+   "reviews": 2,
+   "maps": "https://maps.google.com/?cid=8937916340906159127&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-03",
+   "loc": [
+    40.423641,
+    49.925844
+   ],
+   "district": "Nizami rayonu",
+   "near": "ISKCON Baku (Hare Krishna Temple)",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJmZY_dvCHMEAROQHTEzo6baA": {
+   "id": "ChIJmZY_dvCHMEAROQHTEzo6baA",
+   "name": "Turbo Service Baku MMC",
+   "slug": "turbo-service-baku-mmc-f072",
+   "query": "автосервис",
+   "city": "Bakı",
+   "category": "Ремонт и обслуживание автомобилей",
+   "phone": "+994 50 299 20 15",
+   "wa": "994502992015",
+   "address": "100 Rəşid İsmayılov, Bakı 1117, Азербайджан",
+   "rating": 3.5,
+   "reviews": 4,
+   "maps": "https://maps.google.com/?cid=11559959839645040953&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-03",
+   "loc": [
+    40.42289,
+    49.801796
+   ],
+   "hours": [
+    [
+     450,
+     1020
+    ],
+    [
+     450,
+     1020
+    ],
+    [
+     450,
+     1020
+    ],
+    [
+     450,
+     1020
+    ],
+    [
+     450,
+     1020
+    ],
+    [
+     450,
+     1020
+    ],
+    []
+   ],
+   "district": "Binəqədi",
+   "near": "Bilәcәri dairәsi",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJZzuTomZ9MEARDcFVLaRjSzY": {
+   "id": "ChIJZzuTomZ9MEARDcFVLaRjSzY",
+   "name": "Crème",
+   "slug": "cr-me-6173",
+   "query": "кондитерская",
+   "city": "Bakı",
+   "category": "Кофе с собой",
+   "phone": "+994 50 800 80 87",
+   "wa": "994508008087",
+   "address": "241 Dilarə Əliyeva Küçəsi, Bakı, Азербайджан",
+   "rating": 5,
+   "reviews": 3,
+   "maps": "https://maps.google.com/?cid=3912330258087788813&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-03",
+   "loc": [
+    40.380268,
+    49.856268
+   ],
+   "hours": [
+    [
+     480,
+     1260
+    ],
+    [
+     480,
+     1260
+    ],
+    [
+     480,
+     1260
+    ],
+    [
+     480,
+     1260
+    ],
+    [
+     480,
+     1260
+    ],
+    [
+     480,
+     1260
+    ],
+    [
+     540,
+     1260
+    ]
+   ],
+   "district": "Nəsimi",
+   "near": "Парк Самеда Вургуна",
+   "amen": [
+    "card",
+    "takeout"
+   ],
+   "enriched": true
+  },
+  "ChIJN1EUBMx9MEARZLiXgNwMeGw": {
+   "id": "ChIJN1EUBMx9MEARZLiXgNwMeGw",
+   "name": "Havva Cake Boutique",
+   "slug": "havva-cake-boutique-aee6",
+   "query": "кондитерская",
+   "city": "Bakı",
+   "category": "Кондитерский магазин",
+   "phone": "+994 51 922 20 00",
+   "wa": "994519222000",
+   "address": "Mayakovskaya 4, Bakı, Азербайджан",
+   "rating": 5,
+   "reviews": 2,
+   "maps": "https://maps.google.com/?cid=7816011294491261028&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Instagram",
+   "site_url": "https://www.instagram.com/havva_cakeboutique/",
+   "added": "2026-12-03",
+   "loc": [
+    40.393381,
+    49.877225
+   ],
+   "hours": [
+    [
+     420,
+     1320
+    ],
+    [
+     420,
+     1320
+    ],
+    [
+     420,
+     1320
+    ],
+    [
+     420,
+     1320
+    ],
+    [
+     420,
+     1320
+    ],
+    [
+     420,
+     1320
+    ],
+    [
+     420,
+     1320
+    ]
+   ],
+   "district": "Nərimanov",
+   "near": "Монтинский базар",
+   "amen": [
+    "card",
+    "delivery"
+   ],
+   "enriched": true
+  },
+  "ChIJRw5fGgpjMEARNIxbkISS9qk": {
+   "id": "ChIJRw5fGgpjMEARNIxbkISS9qk",
+   "name": "Bonjour cake",
+   "slug": "bonjour-cake-5638",
+   "query": "кондитерская",
+   "city": "Bakı",
+   "category": "Магазин тортов",
+   "phone": "+994 51 807 03 33",
+   "wa": "994518070333",
+   "address": "137a elşən süleymanov, Bakı, Азербайджан",
+   "rating": 5,
+   "reviews": 21,
+   "maps": "https://maps.google.com/?cid=12247137334735899700&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-03",
+   "loc": [
+    40.409519,
+    49.956174
+   ],
+   "hours": [
+    [
+     420,
+     900
+    ],
+    [
+     420,
+     900
+    ],
+    [
+     420,
+     900
+    ],
+    [
+     420,
+     900
+    ],
+    [
+     420,
+     900
+    ],
+    [
+     420,
+     900
+    ],
+    []
+   ],
+   "district": "Suraxanı",
+   "near": "Universal Market",
+   "amen": [
+    "card",
+    "parking"
+   ],
+   "enriched": true
+  },
+  "ChIJ2yI2PQd9MEARiIMI0AathYg": {
+   "id": "ChIJ2yI2PQd9MEARiIMI0AathYg",
+   "name": "Vanlav",
+   "slug": "vanlav-c09b",
+   "query": "кондитерская",
+   "city": "Bakı",
+   "category": "Кондитерский магазин",
+   "phone": "+994 51 383 41 41",
+   "wa": "994513834141",
+   "address": "4 Üzeyir Hacıbəyli, Bakı 1023, Азербайджан",
+   "rating": 4.6,
+   "reviews": 81,
+   "maps": "https://maps.google.com/?cid=9837459205832344456&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-03",
+   "loc": [
+    40.370995,
+    49.840587
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Səbail",
+   "near": "Malakan",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
   }
  },
- "cursor": 20,
+ "cursor": 10,
  "hunt_cursor": 245,
  "nearby_cursor": 826
 }
