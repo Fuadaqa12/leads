@@ -182675,9 +182675,174 @@
    "near": "Панорама Парк",
    "amen": [],
    "enriched": true
+  },
+  "ChIJzx6jSABjMEARl1hWTtwsObs": {
+   "id": "ChIJzx6jSABjMEARl1hWTtwsObs",
+   "name": "Power GYM",
+   "slug": "power-gym-56a9",
+   "query": "фитнес клуб",
+   "city": "Bakı",
+   "category": "Спортивный зал",
+   "phone": "+994 77 397 14 44",
+   "wa": "994773971444",
+   "address": "137a Elshan Suleymanov, Baku 1118, Азербайджан",
+   "rating": 4.4,
+   "reviews": 9,
+   "maps": "https://maps.google.com/?cid=13490863483483740311&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-04",
+   "loc": [
+    40.409707,
+    49.95678
+   ],
+   "hours": [
+    [
+     420,
+     1380
+    ],
+    [
+     420,
+     1380
+    ],
+    [
+     420,
+     1380
+    ],
+    [
+     420,
+     1380
+    ],
+    [
+     420,
+     1380
+    ],
+    [
+     420,
+     1380
+    ],
+    [
+     600,
+     1320
+    ]
+   ],
+   "district": "Surakhani",
+   "near": "Inci uşaq bağçası",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJM5bSZwB9MEARyzdJ1D2JEBg": {
+   "id": "ChIJM5bSZwB9MEARyzdJ1D2JEBg",
+   "name": "Bayer royal vet klinikası",
+   "slug": "bayer-royal-vet-klinikasi-108f",
+   "query": "ветеринарная клиника",
+   "city": "Bakı",
+   "category": "Ветеринарные услуги",
+   "phone": "+994 12 497 79 25",
+   "wa": "",
+   "address": "26 Nizami St, Baku, Азербайджан",
+   "rating": 2.3,
+   "reviews": 3,
+   "maps": "https://maps.google.com/?cid=1734036755185219531&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-04",
+   "loc": [
+    40.369548,
+    49.828749
+   ],
+   "hours": [
+    [
+     570,
+     1110
+    ],
+    [
+     570,
+     1110
+    ],
+    [
+     570,
+     1110
+    ],
+    [
+     570,
+     1110
+    ],
+    [
+     570,
+     1110
+    ],
+    [
+     570,
+     1110
+    ],
+    [
+     570,
+     1110
+    ]
+   ],
+   "district": "Sabayil",
+   "near": "Faiq Rzayev adına 150 nömrəli tam orta məktəb",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJR2wohll9MEARmh6hFJ8Ifwg": {
+   "id": "ChIJR2wohll9MEARmh6hFJ8Ifwg",
+   "name": "FOTO'N STUDİO",
+   "slug": "foto-n-studi-o-2f74",
+   "query": "фотостудия",
+   "city": "Bakı",
+   "category": "Услуги",
+   "phone": "+994 10 726 02 31",
+   "wa": "994107260231",
+   "address": "114C Aşıq Molla Cümə, Bakı, Азербайджан",
+   "rating": 4.9,
+   "reviews": 57,
+   "maps": "https://maps.google.com/?cid=612217553684602522&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Instagram",
+   "site_url": "https://www.instagram.com/fotonvb/%20%20%20%20https://www.tiktok.com/@fotonvb",
+   "added": "2026-12-04",
+   "loc": [
+    40.403329,
+    49.86443
+   ],
+   "hours": [
+    [
+     480,
+     1320
+    ],
+    [
+     480,
+     1320
+    ],
+    [
+     480,
+     1320
+    ],
+    [
+     480,
+     1320
+    ],
+    [
+     480,
+     1320
+    ],
+    [
+     480,
+     1320
+    ],
+    [
+     540,
+     1260
+    ]
+   ],
+   "district": "Nərimanov",
+   "near": "International 2 Medical Center",
+   "amen": [],
+   "enriched": true
   }
  },
- "cursor": 10,
+ "cursor": 20,
  "hunt_cursor": 272,
  "nearby_cursor": 906
 }
