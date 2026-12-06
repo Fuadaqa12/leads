@@ -186302,9 +186302,265 @@
    "near": "Türkmed Medical Center",
    "amen": [],
    "enriched": true
+  },
+  "ChIJub4KE1V9MEARyZbdgpVphbM": {
+   "id": "ChIJub4KE1V9MEARyZbdgpVphbM",
+   "name": "Alo Servis",
+   "slug": "alo-servis-afc5",
+   "query": "ремонт телефонов",
+   "city": "Bakı",
+   "category": "Магазин электроники",
+   "phone": "+994 55 677 37 27",
+   "wa": "994556773727",
+   "address": "21 37D Azadlıq Prospekti, Bakı, Азербайджан",
+   "rating": 5,
+   "reviews": 7,
+   "maps": "https://maps.google.com/?cid=12935861595558221513&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-06",
+   "loc": [
+    40.377349,
+    49.848168
+   ],
+   "hours": [
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ]
+   ],
+   "district": "Nəsimi",
+   "near": "Азербайджанский Государственный Университет Нефти И Промышленности",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJN0r9nbh9MEARzZ5TsEhJpOc": {
+   "id": "ChIJN0r9nbh9MEARzZ5TsEhJpOc",
+   "name": "Smartfon",
+   "slug": "smartfon-5c24",
+   "query": "ремонт телефонов",
+   "city": "Bakı",
+   "category": "Магазин электроники",
+   "phone": "+994 50 770 33 00",
+   "wa": "994507703300",
+   "address": "43a Bülbül Prospekti, Bakı, Азербайджан",
+   "rating": 4.8,
+   "reviews": 4,
+   "maps": "https://maps.google.com/?cid=16691546695486643917&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Instagram",
+   "site_url": "http://instagram.com/smartfon_azerbaycan",
+   "added": "2026-12-06",
+   "loc": [
+    40.377278,
+    49.842493
+   ],
+   "hours": [
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ]
+   ],
+   "district": "Nəsimi",
+   "near": "\"АФ Молл\" торговый центр",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJgxLu6ep9MEARx38FXW5AtMo": {
+   "id": "ChIJgxLu6ep9MEARx38FXW5AtMo",
+   "name": "Telefon təmiri (ProService)",
+   "slug": "telefon-temiri-proservice-30a1",
+   "query": "ремонт телефонов",
+   "city": "Bakı",
+   "category": "Услуги",
+   "phone": "+994 70 318 46 46",
+   "wa": "994703184646",
+   "address": "Şəmsi Bədəlbəyli, 104 28 May, Bakı, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=14606370334220582855&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Instagram",
+   "site_url": "https://www.instagram.com/pro_service_28/",
+   "added": "2026-12-06",
+   "loc": [
+    40.378828,
+    49.855641
+   ],
+   "hours": [
+    [
+     540,
+     1260
+    ],
+    [
+     540,
+     1260
+    ],
+    [
+     540,
+     1260
+    ],
+    [
+     540,
+     1260
+    ],
+    [
+     540,
+     1260
+    ],
+    [
+     540,
+     1260
+    ],
+    [
+     540,
+     1260
+    ]
+   ],
+   "district": "Nəsimi",
+   "near": "Парк Самеда Вургуна",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJB1eQP8t9MEAR-qIMIe1FMoI": {
+   "id": "ChIJB1eQP8t9MEAR-qIMIe1FMoI",
+   "name": "Ахмед Раджабли",
+   "slug": "ahmed-radzhabli-0126",
+   "query": "ремонт квартир",
+   "city": "Bakı",
+   "category": "Многоквартирный дом",
+   "phone": "",
+   "wa": "",
+   "address": "CV58+PR5, Баку, Азербайджан",
+   "rating": 5,
+   "reviews": 2,
+   "maps": "https://maps.google.com/?cid=9381637858530206458&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-06",
+   "loc": [
+    40.409268,
+    49.867108
+   ],
+   "district": "Нариманов",
+   "near": "abu arena",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJy1NczcN9MEARk7n9ghtslEg": {
+   "id": "ChIJy1NczcN9MEARk7n9ghtslEg",
+   "name": "Love City",
+   "slug": "love-city-939e",
+   "query": "доставка еды",
+   "city": "Bakı",
+   "category": "Семейный ресторан",
+   "phone": "+994 50 348 35 35",
+   "wa": "994503483535",
+   "address": "26 b Üzeyir Hacıbəyov, Bakı, Азербайджан",
+   "rating": 3.8,
+   "reviews": 200,
+   "maps": "https://maps.google.com/?cid=5229923932701571475&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-06",
+   "loc": [
+    40.371709,
+    49.843144
+   ],
+   "hours": [
+    [
+     510,
+     1410
+    ],
+    [
+     510,
+     1410
+    ],
+    [
+     510,
+     1410
+    ],
+    [
+     510,
+     1410
+    ],
+    [
+     510,
+     1410
+    ],
+    [
+     510,
+     1410
+    ],
+    [
+     510,
+     1410
+    ]
+   ],
+   "district": "Səbail",
+   "near": "Бакинский бульвар",
+   "amen": [
+    "card",
+    "takeout",
+    "kids",
+    "reserve"
+   ],
+   "enriched": true
   }
  },
- "cursor": 10,
+ "cursor": 20,
  "hunt_cursor": 327,
  "nearby_cursor": 1066
 }
