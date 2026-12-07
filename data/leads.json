@@ -187168,9 +187168,143 @@
    "near": "Memar Ajami",
    "amen": [],
    "enriched": true
+  },
+  "ChIJMyszAKRjMEARMdpWsOWThz0": {
+   "id": "ChIJMyszAKRjMEARMdpWsOWThz0",
+   "name": "MR turbo service Baku",
+   "slug": "mr-turbo-service-baku-f858",
+   "query": "автосервис",
+   "city": "Bakı",
+   "category": "Ремонт и обслуживание автомобилей",
+   "phone": "+994 55 885 06 25",
+   "wa": "994558850625",
+   "address": "A. Navai 17, Bakı, Азербайджан",
+   "rating": 5,
+   "reviews": 1,
+   "maps": "https://maps.google.com/?cid=4433674972884818481&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-07",
+   "loc": [
+    40.398749,
+    49.922284
+   ],
+   "hours": [
+    [
+     570,
+     1260
+    ],
+    [
+     570,
+     1260
+    ],
+    [
+     570,
+     1260
+    ],
+    [
+     570,
+     1260
+    ],
+    [
+     570,
+     1260
+    ],
+    [
+     570,
+     1260
+    ],
+    []
+   ],
+   "district": "Nizami rayonu",
+   "near": "GlassMan",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJI_cZt7J9MEARF7YBExY55Oo": {
+   "id": "ChIJI_cZt7J9MEARF7YBExY55Oo",
+   "name": "45 Eylec",
+   "slug": "45-eylec-c03e",
+   "query": "шиномонтаж",
+   "city": "Bakı",
+   "category": "Услуги водителя",
+   "phone": "+994 50 500 44 88",
+   "wa": "994505004488",
+   "address": "Ağa Nemətulla, küçesi, Азербайджан",
+   "rating": 5,
+   "reviews": 1,
+   "maps": "https://maps.google.com/?cid=16925716066536109591&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-07",
+   "loc": [
+    40.41065,
+    49.865356
+   ],
+   "hours": [
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ]
+   ],
+   "district": "Nərimanov",
+   "near": "190 Nömrəli məktəb",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJAQBAWfmHMEARbUHMKiExz_o": {
+   "id": "ChIJAQBAWfmHMEARbUHMKiExz_o",
+   "name": "Барамоглу",
+   "slug": "baramoglu-6516",
+   "query": "шиномонтаж",
+   "city": "Bakı",
+   "category": "Ремонт и обслуживание автомобилей",
+   "phone": "",
+   "wa": "",
+   "address": "CV73+PMW, Баку, Азербайджан",
+   "rating": 5,
+   "reviews": 2,
+   "maps": "https://maps.google.com/?cid=18072717848182800749&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-07",
+   "loc": [
+    40.414354,
+    49.854215
+   ],
+   "district": "Нариманов",
+   "near": "Chinar Park",
+   "amen": [],
+   "enriched": true
   }
  },
- "cursor": 20,
+ "cursor": 10,
  "hunt_cursor": 354,
  "nearby_cursor": 1146
 }
