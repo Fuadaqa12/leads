@@ -192627,9 +192627,67 @@
     "kids"
    ],
    "enriched": true
+  },
+  "ChIJ16R09-B9MEARjux-C-EgdDk": {
+   "id": "ChIJ16R09-B9MEARjux-C-EgdDk",
+   "name": "Nata Dry Cleaner",
+   "slug": "nata-dry-cleaner-aafa",
+   "query": "химчистка",
+   "city": "Bakı",
+   "category": "Прачечная",
+   "phone": "+994 70 380 92 92",
+   "wa": "994703809292",
+   "address": "11 Süleyman Vəzirov küçəsi, Bakı, Азербайджан",
+   "rating": 3.8,
+   "reviews": 10,
+   "maps": "https://maps.google.com/?cid=4139970108392926350&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-11",
+   "loc": [
+    40.383834,
+    49.868832
+   ],
+   "hours": [
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1230
+    ],
+    [
+     540,
+     1230
+    ],
+    [
+     540,
+     1230
+    ],
+    [
+     540,
+     1200
+    ]
+   ],
+   "district": "Xətai",
+   "near": "Хатаи",
+   "amen": [
+    "card",
+    "parking"
+   ],
+   "enriched": true
   }
  },
- "cursor": 10,
+ "cursor": 20,
  "hunt_cursor": 462,
  "nearby_cursor": 1466
 }
