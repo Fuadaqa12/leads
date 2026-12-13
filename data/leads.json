@@ -193497,9 +193497,2052 @@
    "near": "Neptun Supermarket Keşlə",
    "amen": [],
    "enriched": true
+  },
+  "ChIJ4QBpiaV9MEARpyF2lTkGQjw": {
+   "id": "ChIJ4QBpiaV9MEARpyF2lTkGQjw",
+   "name": "Irem Studio",
+   "slug": "irem-studio-be1b",
+   "query": "салон красоты",
+   "city": "Bakı",
+   "category": "Салон красоты",
+   "phone": "+994 55 222 38 02",
+   "wa": "994552223802",
+   "address": "215 Bashir Safaroglu St, Baku, Азербайджан",
+   "rating": 4.8,
+   "reviews": 8,
+   "maps": "https://maps.google.com/?cid=4342039835129029031&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.3758,
+    49.843733
+   ],
+   "hours": [
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ]
+   ],
+   "district": "Nasimi",
+   "near": "\"АФ Молл\" торговый центр",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJsTbcxbB9MEARG7bPV5NMNQw": {
+   "id": "ChIJsTbcxbB9MEARG7bPV5NMNQw",
+   "name": "Milabella Beauty Salon",
+   "slug": "milabella-beauty-salon-0460",
+   "query": "салон красоты",
+   "city": "Bakı",
+   "category": "Салон красоты",
+   "phone": "+994 55 588 66 13",
+   "wa": "994555886613",
+   "address": "Nasimi District, A. A, Bakikhanov St, Baku 1000, Азербайджан",
+   "rating": 5,
+   "reviews": 2,
+   "maps": "https://maps.google.com/?cid=879693497937933851&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.387617,
+    49.83116
+   ],
+   "hours": [
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ]
+   ],
+   "district": "Nasimi",
+   "near": "Nasimi District Department of the State Service for Mobilization and Conscription",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJaVagpiR9MEAR4huB-i7ojFQ": {
+   "id": "ChIJaVagpiR9MEAR4huB-i7ojFQ",
+   "name": "Pandora Hair Beauty",
+   "slug": "pandora-hair-beauty-f47e",
+   "query": "салон красоты",
+   "city": "Bakı",
+   "category": "Салон красоты",
+   "phone": "+994 55 259 30 70",
+   "wa": "994552593070",
+   "address": "Yashyl ​​Ada, 19B 2nd Street, Bakı 1025, Азербайджан",
+   "rating": 4.5,
+   "reviews": 8,
+   "maps": "https://maps.google.com/?cid=6092499684394343394&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.381487,
+    49.884962
+   ],
+   "hours": [
+    [
+     570,
+     1140
+    ],
+    [
+     570,
+     1140
+    ],
+    [
+     570,
+     1140
+    ],
+    [
+     570,
+     1140
+    ],
+    [
+     570,
+     1140
+    ],
+    [
+     570,
+     1140
+    ],
+    [
+     570,
+     1140
+    ]
+   ],
+   "district": "Xətai",
+   "near": "Özsüt Ağ şəhər Fəvvarələr Meydanı",
+   "amen": [
+    "card",
+    "parking"
+   ],
+   "enriched": true
+  },
+  "ChIJnfBbry99MEARTIGJq8HjKkk": {
+   "id": "ChIJnfBbry99MEARTIGJq8HjKkk",
+   "name": "THE SPECTER",
+   "slug": "the-specter-5a43",
+   "query": "барбершоп",
+   "city": "Bakı",
+   "category": "Мужская парикмахерская",
+   "phone": "+994 50 220 20 82",
+   "wa": "994502202082",
+   "address": "24 B Əhməd Cavad, Bakı, Азербайджан",
+   "rating": 5,
+   "reviews": 31,
+   "maps": "https://maps.google.com/?cid=5272276734736695628&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.369302,
+    49.833301
+   ],
+   "district": "Səbail",
+   "near": "Азербайджанский Государственный Экономический Университет",
+   "amen": [
+    "card",
+    "kids"
+   ],
+   "enriched": true
+  },
+  "ChIJ8f4Fqmx9MEARq-QW2qBW6Gk": {
+   "id": "ChIJ8f4Fqmx9MEARq-QW2qBW6Gk",
+   "name": "AVVIO BarberShop",
+   "slug": "avvio-barbershop-1dd4",
+   "query": "барбершоп",
+   "city": "Bakı",
+   "category": "Мужская парикмахерская",
+   "phone": "+994 55 401 50 60",
+   "wa": "994554015060",
+   "address": "3 Mərkəzi bulvar küçəsi, 3 boulvard st, Baku, Азербайджан",
+   "rating": 5,
+   "reviews": 30,
+   "maps": "https://maps.google.com/?cid=7631444817432994987&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.384799,
+    49.882826
+   ],
+   "hours": [
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ]
+   ],
+   "district": "Khatai",
+   "near": "Kaspi Liseyi",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJvdL_vj99MEARkdSwcshlb5U": {
+   "id": "ChIJvdL_vj99MEARkdSwcshlb5U",
+   "name": "Barber Baku",
+   "slug": "barber-baku-06bc",
+   "query": "барбершоп",
+   "city": "Bakı",
+   "category": "Парикмахерская",
+   "phone": "+994 51 881 41 57",
+   "wa": "994518814157",
+   "address": "80 Süleyman Tağızadə Küçəsi, Bakı 1005, Азербайджан",
+   "rating": 5,
+   "reviews": 25,
+   "maps": "https://maps.google.com/?cid=10767937145658201233&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.371262,
+    49.833616
+   ],
+   "hours": [
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1290
+    ]
+   ],
+   "district": "Yasamal",
+   "near": "Passage Hotel",
+   "amen": [
+    "kids"
+   ],
+   "enriched": true
+  },
+  "ChIJOUgRdutjMEAR4r0CzNjGolU": {
+   "id": "ChIJOUgRdutjMEAR4r0CzNjGolU",
+   "name": "Dakar Avtomobil Servisi",
+   "slug": "dakar-avtomobil-servisi-c8f1",
+   "query": "автосервис",
+   "city": "Bakı",
+   "category": "Ремонт и обслуживание автомобилей",
+   "phone": "+994 55 371 53 33",
+   "wa": "994553715333",
+   "address": "143A Elşən Süleymanov, Bakı, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=6170713073888968162&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.409032,
+    49.957704
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Suraxanı",
+   "near": "Mәlhәm Beynəlxalq Hospital",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJcdxl2mNiMEARlXNq8PJKfiI": {
+   "id": "ChIJcdxl2mNiMEARlXNq8PJKfiI",
+   "name": "Avto Clinica",
+   "slug": "avto-clinica-f5a2",
+   "query": "автосервис",
+   "city": "Bakı",
+   "category": "Услуги водителя",
+   "phone": "",
+   "wa": "",
+   "address": "CWGG+6RW, Баку, Азербайджан",
+   "rating": 4.8,
+   "reviews": 4,
+   "maps": "https://maps.google.com/?cid=2485506451631141781&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.425611,
+    49.927088
+   ],
+   "district": "Низаминский район",
+   "near": "\"Профи-Ресурс\" Профессионально Техническое Училище",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJw-TY8099MEARA9Erhqs10jU": {
+   "id": "ChIJw-TY8099MEARA9Erhqs10jU",
+   "name": "CarBarber.Baku",
+   "slug": "carbarber-baku-ec80",
+   "query": "автосервис",
+   "city": "Bakı",
+   "category": "Ремонт и обслуживание автомобилей",
+   "phone": "+994 70 380 38 00",
+   "wa": "994703803800",
+   "address": "1156 Fazail Bayramov, Bakı, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=3878221239926116611&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.383706,
+    49.868506
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Xətai",
+   "near": "Хатаи",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJhemtDACJMEARqlo6OJb7Nxw": {
+   "id": "ChIJhemtDACJMEARqlo6OJb7Nxw",
+   "name": "Köhnə Opel avtoservis",
+   "slug": "kohne-opel-avtoservis-da80",
+   "query": "автосервис",
+   "city": "Bakı",
+   "category": "Ремонт и обслуживание автомобилей",
+   "phone": "",
+   "wa": "",
+   "address": "CVHW+G2M, Ziya Bünyadov prospekti, Bakı, Азербайджан",
+   "rating": 5,
+   "reviews": 2,
+   "maps": "https://maps.google.com/?cid=2033370379388082858&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.428842,
+    49.895041
+   ],
+   "district": "Nərimanov",
+   "near": "Opel-Dernegul",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJk-KceQCHMEARz42_R6mI-Gg": {
+   "id": "ChIJk-KceQCHMEARz42_R6mI-Gg",
+   "name": "Ələkbəroğlu Avto Servis",
+   "slug": "elekberoglu-avto-servis-85af",
+   "query": "автосервис",
+   "city": "Bakı",
+   "category": "Ремонт и обслуживание автомобилей",
+   "phone": "+994 70 434 18 00",
+   "wa": "994704341800",
+   "address": "11d Dadaş Bünyadzadə, Bakı, Азербайджан",
+   "rating": 5,
+   "reviews": 4,
+   "maps": "https://maps.google.com/?cid=7563945834803334607&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.388585,
+    49.794031
+   ],
+   "hours": [
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ]
+   ],
+   "district": "Yasamal",
+   "near": "Ramy Dental (Stomotoloji Klinika, diş həkimi)",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJh22UyJSHMEAR2uc41pZP5Ak": {
+   "id": "ChIJh22UyJSHMEAR2uc41pZP5Ak",
+   "name": "Michelin razval balans",
+   "slug": "michelin-razval-balans-e9f1",
+   "query": "шиномонтаж",
+   "city": "Bakı",
+   "category": "Услуги водителя",
+   "phone": "+994 55 234 05 88",
+   "wa": "994552340588",
+   "address": "CR7G+PJV, Баку, Азербайджан",
+   "rating": 5,
+   "reviews": 6,
+   "maps": "https://maps.google.com/?cid=712782150289123290&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.414367,
+    49.826561
+   ],
+   "hours": [
+    [
+     510,
+     1140
+    ],
+    [
+     510,
+     1140
+    ],
+    [
+     510,
+     1140
+    ],
+    [
+     510,
+     1140
+    ],
+    [
+     510,
+     1140
+    ],
+    [
+     510,
+     1140
+    ],
+    [
+     510,
+     1140
+    ]
+   ],
+   "district": "",
+   "near": "Araz Cəfər Xəndan",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJSe0hzgt9MEAREidITfjs-x8": {
+   "id": "ChIJSe0hzgt9MEAREidITfjs-x8",
+   "name": "Brooklyn Coffee",
+   "slug": "brooklyn-coffee-55f8",
+   "query": "кафе",
+   "city": "Bakı",
+   "category": "Кофейня",
+   "phone": "",
+   "wa": "",
+   "address": "100, 104 Nizami Küçəsi, Bakı, Азербайджан",
+   "rating": 4.8,
+   "reviews": 41,
+   "maps": "https://maps.google.com/?cid=2304696185522759442&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.373573,
+    49.842991
+   ],
+   "district": "Səbail",
+   "near": "Парк Сахиль",
+   "amen": [
+    "card",
+    "takeout",
+    "kids"
+   ],
+   "enriched": true
+  },
+  "ChIJLeUuBQB9MEARV3MorEnCIbo": {
+   "id": "ChIJLeUuBQB9MEARV3MorEnCIbo",
+   "name": "BAKKU COFFEE",
+   "slug": "bakku-coffee-8d1e",
+   "query": "кафе",
+   "city": "Bakı",
+   "category": "Кофейня",
+   "phone": "+994 55 884 48 24",
+   "wa": "994558844824",
+   "address": "53a Rashid Behbudov St, Baku, Азербайджан",
+   "rating": 5,
+   "reviews": 72,
+   "maps": "https://maps.google.com/?cid=13412214786962781015&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.379868,
+    49.843981
+   ],
+   "hours": [
+    [
+     420,
+     1440
+    ],
+    [
+     420,
+     1440
+    ],
+    [
+     420,
+     1440
+    ],
+    [
+     420,
+     1440
+    ],
+    [
+     420,
+     1440
+    ],
+    [
+     420,
+     1440
+    ],
+    [
+     420,
+     1440
+    ]
+   ],
+   "district": "Nasimi",
+   "near": "Торговый Центр 28 Mall",
+   "amen": [
+    "card",
+    "parking",
+    "kids"
+   ],
+   "enriched": true
+  },
+  "ChIJx7mq1m59MEARXXCdm1IUcKI": {
+   "id": "ChIJx7mq1m59MEARXXCdm1IUcKI",
+   "name": "KAFE Azərbaycan və Pakistan yeməkləri",
+   "slug": "kafe-azerbaycan-ve-pakistan-yemekleri-5ef5",
+   "query": "кафе",
+   "city": "Bakı",
+   "category": "Кафе",
+   "phone": "",
+   "wa": "",
+   "address": "9RFQ+Q53, Rasul Rza, Baku, Азербайджан",
+   "rating": 5,
+   "reviews": 1,
+   "maps": "https://maps.google.com/?cid=11704877776566579293&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.374392,
+    49.837912
+   ],
+   "district": "Nasimi",
+   "near": "International Medical Center 1",
+   "amen": [
+    "card",
+    "kids"
+   ],
+   "enriched": true
+  },
+  "ChIJdxgDNgB9MEARri2KbyPzyC8": {
+   "id": "ChIJdxgDNgB9MEARri2KbyPzyC8",
+   "name": "Caffe Fino",
+   "slug": "caffe-fino-108e",
+   "query": "кафе",
+   "city": "Bakı",
+   "category": "Кофейня",
+   "phone": "+994 55 319 07 07",
+   "wa": "994553190707",
+   "address": "7 Əfzələddin Xaqani, Bakı, Азербайджан",
+   "rating": 4.8,
+   "reviews": 27,
+   "maps": "https://maps.google.com/?cid=3443269248645475758&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.372331,
+    49.841031
+   ],
+   "hours": [
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1440
+    ],
+    [
+     480,
+     1380
+    ]
+   ],
+   "district": "Səbail",
+   "near": "Торговый Центр Хагани",
+   "amen": [
+    "card",
+    "kids"
+   ],
+   "enriched": true
+  },
+  "ChIJtZBRFEONMEARos4kaQayLhw": {
+   "id": "ChIJtZBRFEONMEARos4kaQayLhw",
+   "name": "Baki corek zavodu",
+   "slug": "baki-corek-zavodu-79c6",
+   "query": "пекарня",
+   "city": "Bakı",
+   "category": "Пекарня",
+   "phone": "",
+   "wa": "",
+   "address": "GWHJ+CP2, Баку, Азербайджан",
+   "rating": 5,
+   "reviews": 2,
+   "maps": "https://maps.google.com/?cid=2030756222594240162&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.528502,
+    49.931769
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "",
+   "near": "Nail market",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJsbLch4xjMEAR9-PheVKTMl0": {
+   "id": "ChIJsbLch4xjMEAR9-PheVKTMl0",
+   "name": "Randevu Plus Tortlar Şirniyyatlar yeməklər",
+   "slug": "randevu-plus-tortlar-sirniyyatlar-yemekl-7679",
+   "query": "кондитерская",
+   "city": "Bakı",
+   "category": "Пекарня",
+   "phone": "+994 10 422 33 77",
+   "wa": "994104223377",
+   "address": "Nizami ray, Q.Qarayev metrosu, 11d Özbəkistan küç., Baku 1115, Азербайджан",
+   "rating": 3.6,
+   "reviews": 5,
+   "maps": "https://maps.google.com/?cid=6715591976804279287&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.415707,
+    49.927459
+   ],
+   "hours": [
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ]
+   ],
+   "district": "Nizami",
+   "near": "School #32",
+   "amen": [
+    "card",
+    "parking",
+    "delivery"
+   ],
+   "enriched": true
+  },
+  "ChIJP1plH4p9MEARvZr66EH48lM": {
+   "id": "ChIJP1plH4p9MEARvZr66EH48lM",
+   "name": "CHINAR CAKE HOUSE",
+   "slug": "chinar-cake-house-9b13",
+   "query": "кондитерская",
+   "city": "Bakı",
+   "category": "Пекарня",
+   "phone": "+994 50 230 77 20",
+   "wa": "994502307720",
+   "address": "75 Nizami St, Baku 1005, Азербайджан",
+   "rating": 2.2,
+   "reviews": 32,
+   "maps": "https://maps.google.com/?cid=6049170211477297853&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.372447,
+    49.838648
+   ],
+   "district": "Nasimi",
+   "near": "Сад имени Хагани",
+   "amen": [
+    "card",
+    "takeout"
+   ],
+   "enriched": true
+  },
+  "ChIJz1ldRABjMEARtq-dUSqAjoc": {
+   "id": "ChIJz1ldRABjMEARtq-dUSqAjoc",
+   "name": "Tortlar Şirniyyatlar Əhmədli",
+   "slug": "tortlar-sirniyyatlar-ehmedli-5074",
+   "query": "кондитерская",
+   "city": "Bakı",
+   "category": "Магазин тортов",
+   "phone": "",
+   "wa": "",
+   "address": "21 Məzahir Rüstəmov, Bakı, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=9767885561059454902&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.388473,
+    49.96255
+   ],
+   "district": "Xətai",
+   "near": "Diaqnoz Tibb Mərkəzi",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJw3QmRgt9MEARBDIuNJszs0s": {
+   "id": "ChIJw3QmRgt9MEARBDIuNJszs0s",
+   "name": "Viva Dessert",
+   "slug": "viva-dessert-8972",
+   "query": "кондитерская",
+   "city": "Bakı",
+   "category": "Кондитерская",
+   "phone": "+994 12 496 39 97",
+   "wa": "",
+   "address": "63A Gədirbəyova küç, Bakı, Азербайджан",
+   "rating": 4,
+   "reviews": 9,
+   "maps": "https://maps.google.com/?cid=5454760315364192772&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.392864,
+    49.863424
+   ],
+   "hours": [
+    [
+     600,
+     1350
+    ],
+    [
+     600,
+     1350
+    ],
+    [
+     600,
+     1350
+    ],
+    [
+     600,
+     1350
+    ],
+    [
+     600,
+     1350
+    ],
+    [
+     600,
+     1350
+    ],
+    [
+     600,
+     1350
+    ]
+   ],
+   "district": "Nərimanov",
+   "near": "Парк центра Гейдара Алиева",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJjWgJIbF9MEARqxzWpP5eFXc": {
+   "id": "ChIJjWgJIbF9MEARqxzWpP5eFXc",
+   "name": "Chocolatier",
+   "slug": "chocolatier-c101",
+   "query": "кондитерская",
+   "city": "Bakı",
+   "category": "Кафе",
+   "phone": "",
+   "wa": "",
+   "address": "10 Haji Zeynalabdin Taghiyev St, Baku 1005, Азербайджан",
+   "rating": 4.7,
+   "reviews": 442,
+   "maps": "https://maps.google.com/?cid=8580869112804547755&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.370265,
+    49.838908
+   ],
+   "hours": [
+    [
+     600,
+     1380
+    ],
+    [
+     600,
+     1380
+    ],
+    [
+     600,
+     1380
+    ],
+    [
+     600,
+     1380
+    ],
+    [
+     600,
+     1380
+    ],
+    [
+     600,
+     1380
+    ],
+    [
+     600,
+     1380
+    ]
+   ],
+   "district": "Sabayil",
+   "near": "Lukoil Azərbaycan",
+   "amen": [
+    "card",
+    "parking",
+    "takeout",
+    "kids",
+    "breakfast"
+   ],
+   "enriched": true
+  },
+  "ChIJidl84k59MEARzm4tB2qEUxk": {
+   "id": "ChIJidl84k59MEARzm4tB2qEUxk",
+   "name": "Lviv Handmade Chocolate Nərimanov",
+   "slug": "lviv-handmade-chocolate-nerimanov-3239",
+   "query": "кондитерская",
+   "city": "Bakı",
+   "category": "Кафе",
+   "phone": "+994 55 444 47 32",
+   "wa": "994554444732",
+   "address": "187 Təbriz, Bakı, Азербайджан",
+   "rating": 4.5,
+   "reviews": 205,
+   "maps": "https://maps.google.com/?cid=1824947864937000654&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.403162,
+    49.870069
+   ],
+   "hours": [
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ]
+   ],
+   "district": "Nərimanov",
+   "near": "Oksigen",
+   "amen": [
+    "card",
+    "takeout",
+    "kids",
+    "reserve",
+    "breakfast"
+   ],
+   "enriched": true
+  },
+  "ChIJ0fF4Wgh9MEAREoGrHcSxnw0": {
+   "id": "ChIJ0fF4Wgh9MEAREoGrHcSxnw0",
+   "name": "Body Factory",
+   "slug": "body-factory-c872",
+   "query": "фитнес клуб",
+   "city": "Bakı",
+   "category": "Спортивный зал",
+   "phone": "+994 70 304 85 25",
+   "wa": "994703048525",
+   "address": "179A Süleyman Rəhimov, Bakı 1009, Азербайджан",
+   "rating": 4.4,
+   "reviews": 26,
+   "maps": "https://maps.google.com/?cid=981698699659542802&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Instagram",
+   "site_url": "https://www.instagram.com/bodyfactoryofficial/?hl=de",
+   "added": "2026-12-13",
+   "loc": [
+    40.380394,
+    49.842731
+   ],
+   "hours": [
+    [
+     420,
+     1320
+    ],
+    [
+     420,
+     1320
+    ],
+    [
+     420,
+     1320
+    ],
+    [
+     420,
+     1320
+    ],
+    [
+     420,
+     1320
+    ],
+    [
+     540,
+     1260
+    ],
+    [
+     540,
+     1080
+    ]
+   ],
+   "district": "Nəsimi",
+   "near": "Fresco",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJ_3woiBRjMEAR2LSjgtZn430": {
+   "id": "ChIJ_3woiBRjMEAR2LSjgtZn430",
+   "name": "School Fitness One",
+   "slug": "school-fitness-one-2e10",
+   "query": "фитнес клуб",
+   "city": "Bakı",
+   "category": "Спортивный зал",
+   "phone": "+994 55 665 28 46",
+   "wa": "994556652846",
+   "address": "150, 1096 Mahsati Ganjavi, Baku 1118, Азербайджан",
+   "rating": 5,
+   "reviews": 46,
+   "maps": "https://maps.google.com/?cid=9071208245466739928&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.404451,
+    49.938858
+   ],
+   "hours": [
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1320
+    ]
+   ],
+   "district": "Nizami",
+   "near": "Университет Хазар",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJs-ISpGV9MEARnAuLB6eEE4k": {
+   "id": "ChIJs-ISpGV9MEARnAuLB6eEE4k",
+   "name": "Gul sifarisi",
+   "slug": "gul-sifarisi-8fe9",
+   "query": "цветочный магазин",
+   "city": "Bakı",
+   "category": "Рынок",
+   "phone": "+994 55 257 00 02",
+   "wa": "994552570002",
+   "address": "Dilarə Əliyeva Küçəsi 239 28may Bakı AZ, 1010 Dilarə Əliyeva Küçəsi, Bakı, Азербайджан",
+   "rating": 4.5,
+   "reviews": 42,
+   "maps": "https://maps.google.com/?cid=9877384260674587548&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.378911,
+    49.851
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Nəsimi",
+   "near": "Prestige foto studio",
+   "amen": [
+    "kids",
+    "wheelchair"
+   ],
+   "enriched": true
+  },
+  "ChIJye-xn8VjMEARA5xm_aZ6KGY": {
+   "id": "ChIJye-xn8VjMEARA5xm_aZ6KGY",
+   "name": "My Flowers BAKU",
+   "slug": "my-flowers-baku-0929",
+   "query": "цветочный магазин",
+   "city": "Bakı",
+   "category": "Рынок",
+   "phone": "+994 50 210 70 36",
+   "wa": "994502107036",
+   "address": "23 Neapol küçəsi, Bakı, Азербайджан",
+   "rating": 4.4,
+   "reviews": 7,
+   "maps": "https://maps.google.com/?cid=7361268448571595779&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.382422,
+    49.961622
+   ],
+   "district": "Xətai",
+   "near": "\"Neapol\" şadlıq sarayı",
+   "amen": [
+    "card",
+    "kids"
+   ],
+   "enriched": true
+  },
+  "ChIJ_0jO-GVjMEARu1Jp0NUm0As": {
+   "id": "ChIJ_0jO-GVjMEARu1Jp0NUm0As",
+   "name": "Nur Balloon Flower Bouquet",
+   "slug": "nur-balloon-flower-bouquet-ef3b",
+   "query": "цветочный магазин",
+   "city": "Bakı",
+   "category": "Цветочный магазин",
+   "phone": "+994 51 880 84 86",
+   "wa": "994518808486",
+   "address": "14 Fətəli Xan Xoyski, Bakı 1142, Азербайджан",
+   "rating": 4.8,
+   "reviews": 19,
+   "maps": "https://maps.google.com/?cid=851223029339476667&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Instagram",
+   "site_url": "http://instagram.com/nur_bouquet_baku",
+   "added": "2026-12-13",
+   "loc": [
+    40.400148,
+    49.853001
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Nərimanov",
+   "near": "Гянджлик Молл",
+   "amen": [
+    "card",
+    "delivery",
+    "wheelchair"
+   ],
+   "enriched": true
+  },
+  "ChIJg_kxFQB9MEARCTSTszG3b9Q": {
+   "id": "ChIJg_kxFQB9MEARCTSTszG3b9Q",
+   "name": "Rozaliya RS flowers",
+   "slug": "rozaliya-rs-flowers-6d1c",
+   "query": "цветочный магазин",
+   "city": "Bakı",
+   "category": "Магазин сувениров",
+   "phone": "",
+   "wa": "",
+   "address": "5 Xocalı prospekti, Bakı, Азербайджан",
+   "rating": 4.9,
+   "reviews": 16,
+   "maps": "https://maps.google.com/?cid=15307655082549654537&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.383232,
+    49.87229
+   ],
+   "district": "Xətai",
+   "near": "Хатаи",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJ9ZOeLx-IMEARRkgj54Q0Oic": {
+   "id": "ChIJ9ZOeLx-IMEARRkgj54Q0Oic",
+   "name": "Mebelux Mebel",
+   "slug": "mebelux-mebel-4c73",
+   "query": "мебель на заказ",
+   "city": "Bakı",
+   "category": "Производитель",
+   "phone": "+994 55 230 88 80",
+   "wa": "994552308880",
+   "address": "2135 Ziya Bunyadov, Bakı, Азербайджан",
+   "rating": 5,
+   "reviews": 1,
+   "maps": "https://maps.google.com/?cid=2826629461546584134&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.425094,
+    49.880818
+   ],
+   "hours": [
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1200
+    ],
+    []
+   ],
+   "district": "Nərimanov",
+   "near": "EuroHome Dernegul",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJUTNtXmN9MEARq20BMepEMCU": {
+   "id": "ChIJUTNtXmN9MEARq20BMepEMCU",
+   "name": "Lux Сoncept Baku",
+   "slug": "lux-soncept-baku-0766",
+   "query": "мебель на заказ",
+   "city": "Bakı",
+   "category": "Магазин мебели",
+   "phone": "+994 55 515 03 08",
+   "wa": "994555150308",
+   "address": "53 Kazım Kazımzade, Bakı 1065, Азербайджан",
+   "rating": 5,
+   "reviews": 8,
+   "maps": "https://maps.google.com/?cid=2679717550920658347&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "сайт не для телефона",
+   "site_url": "https://luxconcept.az/",
+   "added": "2026-12-13",
+   "weak": "mobile",
+   "loc": [
+    40.388202,
+    49.85059
+   ],
+   "hours": [
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ]
+   ],
+   "district": "Nərimanov",
+   "near": "Bazar Store",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJpaFr0Gl9MEARnHbiaKshRHA": {
+   "id": "ChIJpaFr0Gl9MEARnHbiaKshRHA",
+   "name": "Help Animals Hospital Baku",
+   "slug": "help-animals-hospital-baku-6ad1",
+   "query": "ветеринарная клиника",
+   "city": "Bakı",
+   "category": "Ветеринарные услуги",
+   "phone": "+994 55 953 09 09",
+   "wa": "994559530909",
+   "address": "143 Həsən Əliyev Küçəsi, Bakı 1005, Азербайджан",
+   "rating": 4.1,
+   "reviews": 61,
+   "maps": "https://maps.google.com/?cid=8089627850747049628&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.403486,
+    49.853467
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Nərimanov",
+   "near": "Atatürk Park",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJ-YZERACHMEAR-oVpXu8-IG0": {
+   "id": "ChIJ-YZERACHMEAR-oVpXu8-IG0",
+   "name": "Union Vet Care",
+   "slug": "union-vet-care-5cba",
+   "query": "ветеринарная клиника",
+   "city": "Bakı",
+   "category": "Ветеринарные услуги",
+   "phone": "",
+   "wa": "",
+   "address": "96 Moskva prospekti, Bakı, Азербайджан",
+   "rating": 4.2,
+   "reviews": 5,
+   "maps": "https://maps.google.com/?cid=7863354147190965754&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.410261,
+    49.804571
+   ],
+   "district": "Nəsimi",
+   "near": "Meşə tipli park",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJuYwMKNCHMEAROjhHgwG_b4U": {
+   "id": "ChIJuYwMKNCHMEAROjhHgwG_b4U",
+   "name": "Flash Studio",
+   "slug": "flash-studio-c292",
+   "query": "фотостудия",
+   "city": "Bakı",
+   "category": "Услуги",
+   "phone": "+994 70 404 40 44",
+   "wa": "994704044044",
+   "address": "31 Əbdülvahab Salamzadə, Bakı, Азербайджан",
+   "rating": 5,
+   "reviews": 8,
+   "maps": "https://maps.google.com/?cid=9615113742677653562&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Instagram",
+   "site_url": "https://www.instagram.com/flashstudiobaku",
+   "added": "2026-12-13",
+   "loc": [
+    40.405431,
+    49.821585
+   ],
+   "hours": [
+    [
+     600,
+     1560
+    ],
+    [
+     600,
+     1560
+    ],
+    [
+     600,
+     1560
+    ],
+    [
+     600,
+     1560
+    ],
+    [
+     600,
+     1560
+    ],
+    [
+     600,
+     1560
+    ],
+    [
+     600,
+     1560
+    ]
+   ],
+   "district": "Nəsimi",
+   "near": "Improtex Motors",
+   "amen": [
+    "parking"
+   ],
+   "enriched": true
+  },
+  "ChIJQ8z0pql9MEARDMYjb1Amfb4": {
+   "id": "ChIJQ8z0pql9MEARDMYjb1Amfb4",
+   "name": "Prestige foto studio",
+   "slug": "prestige-foto-studio-5258",
+   "query": "фотостудия",
+   "city": "Bakı",
+   "category": "Торговый центр",
+   "phone": "+994 12 498 62 62",
+   "wa": "",
+   "address": "9VG2+8MG, Баку 1003, Азербайджан",
+   "rating": 4.4,
+   "reviews": 10,
+   "maps": "https://maps.google.com/?cid=13726169366198994444&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.375819,
+    49.851693
+   ],
+   "hours": [
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ]
+   ],
+   "district": "Сабаиль",
+   "near": "Французско-Азербайджанский Университет",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJEZha1Xp9MEARbjgZqO2H6zk": {
+   "id": "ChIJEZha1Xp9MEARbjgZqO2H6zk",
+   "name": "Smilestudio",
+   "slug": "smilestudio-c562",
+   "query": "фотостудия",
+   "city": "Bakı",
+   "category": "Услуги",
+   "phone": "+994 50 552 39 19",
+   "wa": "994505523919",
+   "address": "23 8 Noyabr Prospekti, Bakı 1025, Азербайджан",
+   "rating": 5,
+   "reviews": 2,
+   "maps": "https://maps.google.com/?cid=4173578934486120558&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Instagram",
+   "site_url": "https://www.instagram.com/smilestudio.az?igsh=dXJjb3llM2t3NHJ6&utm_source=qr",
+   "added": "2026-12-13",
+   "loc": [
+    40.379157,
+    49.878769
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Xətai",
+   "near": "Торговый центр «Амай»",
+   "amen": [
+    "parking"
+   ],
+   "enriched": true
+  },
+  "ChIJGeoOGgB9MEARYkpXQAsXW1o": {
+   "id": "ChIJGeoOGgB9MEARYkpXQAsXW1o",
+   "name": "Blooming Clinic",
+   "slug": "blooming-clinic-a949",
+   "query": "косметология",
+   "city": "Bakı",
+   "category": "Косметологическая клиника",
+   "phone": "",
+   "wa": "",
+   "address": "40 Imran Gasimov, Baku 1047, Азербайджан",
+   "rating": 3,
+   "reviews": 2,
+   "maps": "https://maps.google.com/?cid=6510823023385725538&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.394237,
+    49.840086
+   ],
+   "hours": [
+    [
+     600,
+     1260
+    ],
+    [
+     600,
+     1260
+    ],
+    [
+     600,
+     1260
+    ],
+    [
+     600,
+     1260
+    ],
+    [
+     600,
+     1260
+    ],
+    [
+     600,
+     1260
+    ],
+    [
+     600,
+     1260
+    ]
+   ],
+   "district": "Nasimi",
+   "near": "Referans Poliklinik Nəsimi filialı",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJqb9O0wZ9MEARU3vFTbyQgj4": {
+   "id": "ChIJqb9O0wZ9MEARU3vFTbyQgj4",
+   "name": "The GRAND Massage SPA",
+   "slug": "the-grand-massage-spa-da20",
+   "query": "спа салон",
+   "city": "Bakı",
+   "category": "Массажный салон",
+   "phone": "+994 51 410 01 12",
+   "wa": "994514100112",
+   "address": "15 Zərifə Əliyeva Küçəsi, Bakı 1001, Азербайджан",
+   "rating": 4.9,
+   "reviews": 169,
+   "maps": "https://maps.google.com/?cid=4504321715756956499&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.369177,
+    49.840426
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Səbail",
+   "near": "Национальный Музей Истории Азербайджана",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJ0U4RvqCHMEARh2oKRNF_feo": {
+   "id": "ChIJ0U4RvqCHMEARh2oKRNF_feo",
+   "name": "Coffee Passengers",
+   "slug": "coffee-passengers-46ce",
+   "query": "кафе",
+   "city": "Bakı",
+   "category": "Кофейня",
+   "phone": "+994 55 241 02 05",
+   "wa": "994552410205",
+   "address": "Bakı şəh, Millenium ş.s. qarşısı, 103 Mir Cəlal, Bakı 1147, Азербайджан",
+   "rating": 5,
+   "reviews": 50,
+   "maps": "https://maps.google.com/?cid=16896801913730394759&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.422455,
+    49.815838
+   ],
+   "hours": [
+    [
+     600,
+     1500
+    ],
+    [
+     600,
+     1500
+    ],
+    [
+     600,
+     1500
+    ],
+    [
+     600,
+     1500
+    ],
+    [
+     600,
+     1500
+    ],
+    [
+     600,
+     1500
+    ],
+    [
+     660,
+     1500
+    ]
+   ],
+   "district": "Binəqədi",
+   "near": "Bolmart | 9-cu mkr",
+   "amen": [
+    "card",
+    "parking",
+    "delivery",
+    "takeout",
+    "kids",
+    "reserve"
+   ],
+   "enriched": true
+  },
+  "ChIJwRYiiOV_MEARVmPgEqtkBQg": {
+   "id": "ChIJwRYiiOV_MEARVmPgEqtkBQg",
+   "name": "Buğda Cake House",
+   "slug": "bugda-cake-house-2be1",
+   "query": "пекарня",
+   "city": "Bakı",
+   "category": "Кондитерская",
+   "phone": "+994 70 491 21 06",
+   "wa": "994704912106",
+   "address": "24 Gülbala Əliyev, Bakı 1073, Азербайджан",
+   "rating": 5,
+   "reviews": 12,
+   "maps": "https://maps.google.com/?cid=577978813105857366&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.340564,
+    49.83253
+   ],
+   "hours": [
+    [
+     420,
+     1380
+    ],
+    [
+     420,
+     1380
+    ],
+    [
+     420,
+     1380
+    ],
+    [
+     420,
+     1380
+    ],
+    [
+     420,
+     1380
+    ],
+    [
+     420,
+     1380
+    ],
+    [
+     420,
+     1380
+    ]
+   ],
+   "district": "Səbail",
+   "near": "LANDAU School - Bayil Campus",
+   "amen": [
+    "takeout"
+   ],
+   "enriched": true
+  },
+  "ChIJxRqsV3BjMEAR1bNNzQd5yMc": {
+   "id": "ChIJxRqsV3BjMEAR1bNNzQd5yMc",
+   "name": "Hayat.flowers.baku gul salonu",
+   "slug": "hayat-flowers-baku-gul-salonu-68c9",
+   "query": "цветочный магазин",
+   "city": "Bakı",
+   "category": "Цветочный магазин",
+   "phone": "+994 99 994 01 01",
+   "wa": "994999940101",
+   "address": "63 Xudu Məmmədov, Bakı 1035, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=14395889283305944021&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-13",
+   "loc": [
+    40.372005,
+    49.951181
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Xətai",
+   "near": "Neptun Supermarket Həzi Aslanov-1",
+   "amen": [],
+   "enriched": true
   }
  },
  "cursor": 10,
- "hunt_cursor": 489,
- "nearby_cursor": 1546
+ "hunt_cursor": 516,
+ "nearby_cursor": 1626
 }
