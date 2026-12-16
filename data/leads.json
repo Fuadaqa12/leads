@@ -197480,9 +197480,68 @@
     "breakfast"
    ],
    "enriched": true
+  },
+  "ChIJhWKwNSx9MEARRHfthJRC8gY": {
+   "id": "ChIJhWKwNSx9MEARRHfthJRC8gY",
+   "name": "Makfit - Lifestyle Fitness Club",
+   "slug": "makfit-lifestyle-fitness-club-84ef",
+   "query": "фитнес клуб",
+   "city": "Bakı",
+   "category": "Фитнес-клуб",
+   "phone": "+994 10 100 79 00",
+   "wa": "994101007900",
+   "address": "Narimanov District, Street 7 Ulvi Bunyadzade, Bakı 1008, Азербайджан",
+   "rating": 4.9,
+   "reviews": 67,
+   "maps": "https://maps.google.com/?cid=500535714244294468&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-16",
+   "loc": [
+    40.387901,
+    49.850214
+   ],
+   "hours": [
+    [
+     360,
+     1380
+    ],
+    [
+     360,
+     1380
+    ],
+    [
+     360,
+     1380
+    ],
+    [
+     360,
+     1380
+    ],
+    [
+     360,
+     1380
+    ],
+    [
+     420,
+     1320
+    ],
+    [
+     420,
+     1320
+    ]
+   ],
+   "district": "Nərimanov",
+   "near": "Мечеть Абу Бакр",
+   "amen": [
+    "card",
+    "parking",
+    "kids"
+   ],
+   "enriched": true
   }
  },
- "cursor": 10,
+ "cursor": 20,
  "hunt_cursor": 570,
  "nearby_cursor": 1786
 }
