@@ -199132,9 +199132,287 @@
    "near": "21 saylı şəhər poliklinikası",
    "amen": [],
    "enriched": true
+  },
+  "ChIJA35TT-99MEARl9mbVCfnC64": {
+   "id": "ChIJA35TT-99MEARl9mbVCfnC64",
+   "name": "Lispoo Flower",
+   "slug": "lispoo-flower-06fb",
+   "query": "цветочный магазин",
+   "city": "Bakı",
+   "category": "Цветочный магазин",
+   "phone": "+994 10 353 09 09",
+   "wa": "994103530909",
+   "address": "Afiyaddin jalilov, Bakı 1000, Азербайджан",
+   "rating": 5,
+   "reviews": 8,
+   "maps": "https://maps.google.com/?cid=12541371743452518807&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-17",
+   "loc": [
+    40.377777,
+    49.866676
+   ],
+   "hours": [
+    [
+     480,
+     1560
+    ],
+    [
+     480,
+     1560
+    ],
+    [
+     480,
+     1560
+    ],
+    [
+     480,
+     1560
+    ],
+    [
+     480,
+     1560
+    ],
+    [
+     480,
+     1560
+    ],
+    [
+     480,
+     1560
+    ]
+   ],
+   "district": "Xətai",
+   "near": "Музей Cовременного Искусства Баку",
+   "amen": [
+    "card",
+    "delivery"
+   ],
+   "enriched": true
+  },
+  "ChIJTWjnA7h7MEARAAmPtensME8": {
+   "id": "ChIJTWjnA7h7MEARAAmPtensME8",
+   "name": "Dry Clean Center",
+   "slug": "dry-clean-center-7dde",
+   "query": "химчистка",
+   "city": "Bakı",
+   "category": "Прачечная",
+   "phone": "+994 55 711 61 16",
+   "wa": "994557116116",
+   "address": "Panorama park, Yaşayış kompleksi, 29/30 Gəncə prospekti, Bakı 1121, Азербайджан",
+   "rating": 3.8,
+   "reviews": 25,
+   "maps": "https://maps.google.com/?cid=5706321216396003584&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-17",
+   "loc": [
+    40.355315,
+    49.961575
+   ],
+   "hours": [
+    [
+     540,
+     1140
+    ],
+    [
+     540,
+     1140
+    ],
+    [
+     540,
+     1140
+    ],
+    [
+     540,
+     1140
+    ],
+    [
+     540,
+     1140
+    ],
+    [
+     540,
+     1140
+    ],
+    [
+     540,
+     1140
+    ]
+   ],
+   "district": "Xətai",
+   "near": "Панорама Парк",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJ2yYR6GN9MEARCqVPY5OnCGU": {
+   "id": "ChIJ2yYR6GN9MEARCqVPY5OnCGU",
+   "name": "Brillo- DRY Cleaning Laundry",
+   "slug": "brillo-dry-cleaning-laundry-3bc1",
+   "query": "химчистка",
+   "city": "Bakı",
+   "category": "Прачечная",
+   "phone": "",
+   "wa": "",
+   "address": "82 Həsən Əliyev Küçəsi, Bakı 1069, Азербайджан",
+   "rating": 4.3,
+   "reviews": 9,
+   "maps": "https://maps.google.com/?cid=7280253049112601866&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-17",
+   "loc": [
+    40.400342,
+    49.840891
+   ],
+   "hours": [
+    [
+     480,
+     1140
+    ],
+    [
+     480,
+     1140
+    ],
+    [
+     480,
+     1140
+    ],
+    [
+     480,
+     1140
+    ],
+    [
+     480,
+     1140
+    ],
+    [
+     480,
+     1140
+    ],
+    [
+     480,
+     1140
+    ]
+   ],
+   "district": "Nərimanov",
+   "near": "Baku Health Center",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJx9uF-T6HMEARYlojfdVPJMk": {
+   "id": "ChIJx9uF-T6HMEARYlojfdVPJMk",
+   "name": "Hello Studio",
+   "slug": "hello-studio-67ff",
+   "query": "фотостудия",
+   "city": "Bakı",
+   "category": "Услуги",
+   "phone": "+994 50 479 48 39",
+   "wa": "994504794839",
+   "address": "Əhməd Rəcəbli küç 31/5, Baku 1075, Азербайджан",
+   "rating": 3.8,
+   "reviews": 11,
+   "maps": "https://maps.google.com/?cid=14493797279131196002&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-17",
+   "loc": [
+    40.413531,
+    49.858968
+   ],
+   "hours": [
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ]
+   ],
+   "district": "Narimanov",
+   "near": "Evrika elim və texnologiya liseyi",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJdd49FS6HMEARH7TliZb6PKM": {
+   "id": "ChIJdd49FS6HMEARH7TliZb6PKM",
+   "name": "Pink Photostudio",
+   "slug": "pink-photostudio-a813",
+   "query": "фотостудия",
+   "city": "Bakı",
+   "category": "Услуги",
+   "phone": "+994 99 530 00 03",
+   "wa": "994995300003",
+   "address": "236 Aşıq Molla Cümə, Bakı, Азербайджан",
+   "rating": 3.8,
+   "reviews": 17,
+   "maps": "https://maps.google.com/?cid=11762551851250463775&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-17",
+   "loc": [
+    40.414124,
+    49.860275
+   ],
+   "hours": [
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ]
+   ],
+   "district": "Nərimanov",
+   "near": "Chinar Park",
+   "amen": [],
+   "enriched": true
   }
  },
- "cursor": 10,
+ "cursor": 20,
  "hunt_cursor": 624,
  "nearby_cursor": 1946
 }
