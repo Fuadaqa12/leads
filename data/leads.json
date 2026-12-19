@@ -201456,9 +201456,177 @@
     "parking"
    ],
    "enriched": true
+  },
+  "ChIJ74p8N6R9MEAROPpkFntVodI": {
+   "id": "ChIJ74p8N6R9MEAROPpkFntVodI",
+   "name": "IRON ERA | Mehman Fitness",
+   "slug": "iron-era-mehman-fitness-6012",
+   "query": "фитнес клуб",
+   "city": "Bakı",
+   "category": "Спортивный зал",
+   "phone": "+994 50 866 51 16",
+   "wa": "994508665116",
+   "address": "49 Rashid Behbudov St, Baku, Азербайджан",
+   "rating": 4.7,
+   "reviews": 42,
+   "maps": "https://maps.google.com/?cid=15177506206360336952&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Facebook",
+   "site_url": "https://www.facebook.com/share/18jQSLCRho/",
+   "added": "2026-12-19",
+   "loc": [
+    40.379296,
+    49.844221
+   ],
+   "hours": [
+    [
+     540,
+     1320
+    ],
+    [
+     540,
+     1320
+    ],
+    [
+     540,
+     1320
+    ],
+    [
+     540,
+     1320
+    ],
+    [
+     540,
+     1320
+    ],
+    [
+     540,
+     1320
+    ],
+    []
+   ],
+   "district": "Nasimi",
+   "near": "Торговый Центр 28 Mall",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJU7YwNshjMEARr6zhhHusj_E": {
+   "id": "ChIJU7YwNshjMEARr6zhhHusj_E",
+   "name": "079 Service",
+   "slug": "079-service-6f45",
+   "query": "ремонт телефонов",
+   "city": "Bakı",
+   "category": "Услуги",
+   "phone": "+994 70 809 00 79",
+   "wa": "994708090079",
+   "address": "61 Şirin Mirzəyev, Bakı, Азербайджан",
+   "rating": 5,
+   "reviews": 193,
+   "maps": "https://maps.google.com/?cid=17406320731320593583&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Taplink",
+   "site_url": "https://taplink.cc/079service",
+   "added": "2026-12-19",
+   "loc": [
+    40.415963,
+    49.935864
+   ],
+   "hours": [
+    [
+     660,
+     1380
+    ],
+    [
+     600,
+     1380
+    ],
+    [
+     600,
+     1410
+    ],
+    [
+     600,
+     1350
+    ],
+    [
+     660,
+     1380
+    ],
+    [
+     630,
+     1320
+    ],
+    [
+     660,
+     1200
+    ]
+   ],
+   "district": "Nizami rayonu",
+   "near": "Мемориал",
+   "amen": [
+    "parking"
+   ],
+   "enriched": true
+  },
+  "ChIJD_I8Mfd9MEARLF_4Bdpg3NE": {
+   "id": "ChIJD_I8Mfd9MEARLF_4Bdpg3NE",
+   "name": "1look studio",
+   "slug": "1look-studio-42e0",
+   "query": "фотостудия",
+   "city": "Bakı",
+   "category": "Услуги",
+   "phone": "+994 55 644 66 46",
+   "wa": "994556446646",
+   "address": "Баку 1034, Азербайджан",
+   "rating": 5,
+   "reviews": 39,
+   "maps": "https://maps.google.com/?cid=15122068138322583340&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Instagram",
+   "site_url": "https://instagram.com/1look_studio?igshid=MzRlODBiNWFlZA==",
+   "added": "2026-12-19",
+   "loc": [
+    40.402651,
+    49.876103
+   ],
+   "hours": [
+    [
+     660,
+     1260
+    ],
+    [
+     660,
+     1260
+    ],
+    [
+     660,
+     1260
+    ],
+    [
+     660,
+     1260
+    ],
+    [
+     660,
+     1290
+    ],
+    [
+     660,
+     1260
+    ],
+    [
+     660,
+     1260
+    ]
+   ],
+   "district": "Нариманов",
+   "near": "Metropark Shopping Mall",
+   "amen": [
+    "parking"
+   ],
+   "enriched": true
   }
  },
- "cursor": 10,
+ "cursor": 20,
  "hunt_cursor": 678,
  "nearby_cursor": 2106
 }
