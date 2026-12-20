@@ -202258,9 +202258,495 @@
    "near": "Azad Gulus Modern Dental Cilinic",
    "amen": [],
    "enriched": true
+  },
+  "ChIJhZhNqMaHMEARNhaduqx12bs": {
+   "id": "ChIJhZhNqMaHMEARNhaduqx12bs",
+   "name": "Gym",
+   "slug": "gym-8a38",
+   "query": "фитнес клуб",
+   "city": "Bakı",
+   "category": "Спортивный зал",
+   "phone": "",
+   "wa": "",
+   "address": "135 Məhəmməd Xiyabani, Bakı, Азербайджан",
+   "rating": 5,
+   "reviews": 2,
+   "maps": "https://maps.google.com/?cid=13535979539764418102&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-20",
+   "loc": [
+    40.400626,
+    49.797381
+   ],
+   "district": "Yasamal",
+   "near": "Bazarstore Xiyabani",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJJRpT1wB9MEARAjqYfbiOTbA": {
+   "id": "ChIJJRpT1wB9MEARAjqYfbiOTbA",
+   "name": "Lalaler art studio",
+   "slug": "lalaler-art-studio-82b0",
+   "query": "фотостудия",
+   "city": "Bakı",
+   "category": "Магазин одежды",
+   "phone": "+994 50 963 01 17",
+   "wa": "994509630117",
+   "address": "Müslüm Maqomayev, Bakı, Азербайджан",
+   "rating": 5,
+   "reviews": 26,
+   "maps": "https://maps.google.com/?cid=12703967046914292226&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-20",
+   "loc": [
+    40.366165,
+    49.834096
+   ],
+   "hours": [
+    [
+     540,
+     1320
+    ],
+    [
+     540,
+     1320
+    ],
+    [
+     540,
+     1320
+    ],
+    [
+     540,
+     1320
+    ],
+    [
+     540,
+     1320
+    ],
+    [
+     540,
+     1320
+    ],
+    [
+     660,
+     1200
+    ]
+   ],
+   "district": "Səbail",
+   "near": "Дворец Ширваншахов",
+   "amen": [
+    "card",
+    "delivery"
+   ],
+   "enriched": true
+  },
+  "ChIJ4zWmfyd9MEARmA1IGjzfouo": {
+   "id": "ChIJ4zWmfyd9MEARmA1IGjzfouo",
+   "name": "Englify",
+   "slug": "englify-afaf",
+   "query": "курсы английского",
+   "city": "Bakı",
+   "category": "Учебное заведение",
+   "phone": "+994 77 499 88 89",
+   "wa": "994774998889",
+   "address": "Баку, Азербайджан",
+   "rating": 5,
+   "reviews": 1,
+   "maps": "https://maps.google.com/?cid=16907321400334224792&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-20",
+   "loc": [
+    40.402106,
+    49.861269
+   ],
+   "hours": [
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ]
+   ],
+   "district": "Нариманов",
+   "near": "International 2 Medical Center",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJKV0N5w19MEARCStAYTzv3g4": {
+   "id": "ChIJKV0N5w19MEARCStAYTzv3g4",
+   "name": "Veritas Academy",
+   "slug": "veritas-academy-f659",
+   "query": "курсы английского",
+   "city": "Bakı",
+   "category": "Учебное заведение",
+   "phone": "+994 12 404 12 72",
+   "wa": "",
+   "address": "9VP4+947, Şah İsmayıl Xətai prospekti, Bakı, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=1071556803969428233&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Facebook",
+   "site_url": "https://m.facebook.com/Veritas-238627016611221/",
+   "added": "2026-12-20",
+   "loc": [
+    40.385907,
+    49.855289
+   ],
+   "hours": [
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    []
+   ],
+   "district": "Nərimanov",
+   "near": "Şərq Bazarı",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJWbjTQ3Z9MEARXKbQmGvCUFw": {
+   "id": "ChIJWbjTQ3Z9MEARXKbQmGvCUFw",
+   "name": "Derma Esthetic School",
+   "slug": "derma-esthetic-school-546d",
+   "query": "косметология",
+   "city": "Bakı",
+   "category": "Медицинский центр",
+   "phone": "+994 55 558 48 20",
+   "wa": "994555584820",
+   "address": "8, 10 Mirzəbala Əhmədzadə, Bakı 1033, Азербайджан",
+   "rating": 5,
+   "reviews": 2,
+   "maps": "https://maps.google.com/?cid=6652030417007322716&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-20",
+   "loc": [
+    40.400013,
+    49.872391
+   ],
+   "hours": [
+    [
+     600,
+     1080
+    ],
+    [
+     600,
+     1080
+    ],
+    [
+     600,
+     1080
+    ],
+    [
+     600,
+     1080
+    ],
+    [
+     600,
+     1080
+    ],
+    [
+     600,
+     1080
+    ],
+    [
+     600,
+     1080
+    ]
+   ],
+   "district": "Nərimanov",
+   "near": "Orta məktəb №193",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJ9ZHUq6N9MEARUaKqiT_NwPg": {
+   "id": "ChIJ9ZHUq6N9MEARUaKqiT_NwPg",
+   "name": "Баня Ага Микаил",
+   "slug": "banya-aga-mikail-9b22",
+   "query": "массаж",
+   "city": "Bakı",
+   "category": "Общественная баня",
+   "phone": "+994 12 492 74 21",
+   "wa": "",
+   "address": "9R7M+P4R, Баку, Азербайджан",
+   "rating": 4.5,
+   "reviews": 203,
+   "maps": "https://maps.google.com/?cid=17924552189710869073&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Facebook",
+   "site_url": "https://www.facebook.com/meshediibadhamami/",
+   "added": "2026-12-20",
+   "loc": [
+    40.364369,
+    49.83275
+   ],
+   "hours": [
+    [
+     660,
+     1320
+    ],
+    [
+     660,
+     1320
+    ],
+    [
+     660,
+     1320
+    ],
+    [
+     660,
+     1320
+    ],
+    [
+     660,
+     1320
+    ],
+    [
+     660,
+     1320
+    ],
+    [
+     660,
+     1320
+    ]
+   ],
+   "district": "Сабаиль",
+   "near": "Сад Филармонии",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJE8AfDQR9MEAR4Xc-rxsfnMQ": {
+   "id": "ChIJE8AfDQR9MEAR4Xc-rxsfnMQ",
+   "name": "Детский сад №52",
+   "slug": "detskiy-sad-52-d034",
+   "query": "детский центр",
+   "city": "Bakı",
+   "category": "Школа",
+   "phone": "",
+   "wa": "",
+   "address": "217 Bashir Safar-Oghlu St, Baku, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=14167232731565422561&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-20",
+   "loc": [
+    40.375713,
+    49.843413
+   ],
+   "district": "Nasimi",
+   "near": "\"АФ Молл\" торговый центр",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJKdkA3WB9MEAR7OtPCDXPIVg": {
+   "id": "ChIJKdkA3WB9MEAR7OtPCDXPIVg",
+   "name": "MixPro Education",
+   "slug": "mixpro-education-9ae2",
+   "query": "автошкола",
+   "city": "Bakı",
+   "category": "автошкола",
+   "phone": "+994 51 432 11 99",
+   "wa": "994514321199",
+   "address": "Aynalı Plaza, 156 Ahmad Rajabli, Baku 1075, Азербайджан",
+   "rating": 5,
+   "reviews": 6,
+   "maps": "https://maps.google.com/?cid=6350584776248781804&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-20",
+   "loc": [
+    40.410077,
+    49.863633
+   ],
+   "hours": [
+    [
+     600,
+     1080
+    ],
+    [
+     600,
+     1080
+    ],
+    [
+     600,
+     1080
+    ],
+    [
+     600,
+     1080
+    ],
+    [
+     600,
+     1080
+    ],
+    [
+     600,
+     1080
+    ],
+    []
+   ],
+   "district": "Narimanov",
+   "near": "Lor Hospital",
+   "amen": [
+    "parking"
+   ],
+   "enriched": true
+  },
+  "ChIJzXZyqMGHMEAR9Pija0p0M4E": {
+   "id": "ChIJzXZyqMGHMEAR9Pija0p0M4E",
+   "name": "ZooCan",
+   "slug": "zoocan-f9d8",
+   "query": "ветеринарная клиника",
+   "city": "Bakı",
+   "category": "Магазин",
+   "phone": "+994 10 395 56 11",
+   "wa": "994103955611",
+   "address": "Nizami Nərimanov, Bakı 1130, Азербайджан",
+   "rating": 5,
+   "reviews": 2,
+   "maps": "https://maps.google.com/?cid=9309912717687257332&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-20",
+   "loc": [
+    40.418294,
+    49.838783
+   ],
+   "hours": [
+    [
+     600,
+     1440
+    ],
+    [
+     600,
+     1440
+    ],
+    [
+     600,
+     1440
+    ],
+    [
+     600,
+     1440
+    ],
+    [
+     600,
+     1440
+    ],
+    [
+     600,
+     1440
+    ],
+    [
+     600,
+     1440
+    ]
+   ],
+   "district": "Binəqədi",
+   "near": "10 Saylı Poliklinika",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJqySCclNjMEARptgSRyobc3w": {
+   "id": "ChIJqySCclNjMEARptgSRyobc3w",
+   "name": "Dirnaq ustasi",
+   "slug": "dirnaq-ustasi-117b",
+   "query": "салон красоты",
+   "city": "Bakı",
+   "category": "Маникюр и педикюр",
+   "phone": "+994 55 907 93 82",
+   "wa": "994559079382",
+   "address": "v massivi, Bakı 1091, Азербайджан",
+   "rating": 5,
+   "reviews": 4,
+   "maps": "https://maps.google.com/?cid=8967541151419783334&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-20",
+   "loc": [
+    40.385519,
+    49.982934
+   ],
+   "hours": [
+    [
+     540,
+     1320
+    ],
+    [
+     540,
+     1320
+    ],
+    [
+     540,
+     1320
+    ],
+    [
+     540,
+     1320
+    ],
+    [
+     540,
+     1320
+    ],
+    [
+     660,
+     1200
+    ],
+    []
+   ],
+   "district": "Suraxanı",
+   "near": "Secondary school No. 285",
+   "amen": [],
+   "enriched": true
   }
  },
  "cursor": 10,
- "hunt_cursor": 705,
- "nearby_cursor": 2186
+ "hunt_cursor": 732,
+ "nearby_cursor": 2266
 }
