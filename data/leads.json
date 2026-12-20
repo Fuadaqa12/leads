@@ -202094,9 +202094,173 @@
    "near": "3 saylı Masazır qəsəbə məktəbi",
    "amen": [],
    "enriched": true
+  },
+  "ChIJC7nbGgSJMEARUqF1i68VdFc": {
+   "id": "ChIJC7nbGgSJMEARUqF1i68VdFc",
+   "name": "ALMEEZAN AVTOSERVIS",
+   "slug": "almeezan-avtoservis-ae93",
+   "query": "автосервис",
+   "city": "Bakı",
+   "category": "Ремонт и обслуживание автомобилей",
+   "phone": "+994 50 732 01 64",
+   "wa": "994507320164",
+   "address": "Bakı şəhəri, 15 sutkanin Binəqədi- Mehdiabad yolu, Bakı 1120, Азербайджан",
+   "rating": 5,
+   "reviews": 1,
+   "maps": "https://maps.google.com/?cid=6301685622301368658&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-20",
+   "loc": [
+    40.46385,
+    49.845323
+   ],
+   "hours": [
+    [
+     540,
+     1140
+    ],
+    [
+     540,
+     1140
+    ],
+    [
+     540,
+     1140
+    ],
+    [
+     540,
+     1140
+    ],
+    [],
+    [
+     540,
+     1140
+    ],
+    [
+     540,
+     1140
+    ]
+   ],
+   "district": "Binəqədi",
+   "near": "Good Teker",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJTTou6wtjMEARLkMJviLV8ao": {
+   "id": "ChIJTTou6wtjMEARLkMJviLV8ao",
+   "name": "Effektiv Servis (Bakixanov)",
+   "slug": "effektiv-servis-bakixanov-9391",
+   "query": "автосервис",
+   "city": "Bakı",
+   "category": "Ремонт и обслуживание автомобилей",
+   "phone": "+994 77 577 72 01",
+   "wa": "994775777201",
+   "address": "241 Nazim Ismayilov St, Baku 1040, Азербайджан",
+   "rating": 5,
+   "reviews": 2,
+   "maps": "https://maps.google.com/?cid=12317860801028899630&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-20",
+   "loc": [
+    40.421599,
+    49.970021
+   ],
+   "hours": [
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     600,
+     1200
+    ]
+   ],
+   "district": "Sabunchu",
+   "near": "271 Saylı Orta Məktəb",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJa6MvMF99MEARRhCgbSnuOI0": {
+   "id": "ChIJa6MvMF99MEARRhCgbSnuOI0",
+   "name": "Avto Yuma / Мойка",
+   "slug": "avto-yuma-moyka-89fd",
+   "query": "автомойка",
+   "city": "Bakı",
+   "category": "Автомойка",
+   "phone": "+994 70 841 70 77",
+   "wa": "994708417077",
+   "address": "9RMJ+M2F, Zivərbəy Əhmədbəyov küçəsi, Bakı, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=10176145219743912006&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-20",
+   "loc": [
+    40.384194,
+    49.830061
+   ],
+   "hours": [
+    [
+     480,
+     1140
+    ],
+    [
+     480,
+     1140
+    ],
+    [
+     480,
+     1140
+    ],
+    [
+     480,
+     1140
+    ],
+    [
+     480,
+     1140
+    ],
+    [
+     480,
+     1140
+    ],
+    [
+     480,
+     1140
+    ]
+   ],
+   "district": "Yasamal",
+   "near": "Azad Gulus Modern Dental Cilinic",
+   "amen": [],
+   "enriched": true
   }
  },
- "cursor": 20,
+ "cursor": 10,
  "hunt_cursor": 705,
  "nearby_cursor": 2186
 }
