@@ -202744,9 +202744,466 @@
    "near": "Secondary school No. 285",
    "amen": [],
    "enriched": true
+  },
+  "ChIJNU7Ny2eHMEARjPVf9s0DdH8": {
+   "id": "ChIJNU7Ny2eHMEARjPVf9s0DdH8",
+   "name": "Kombi yuma",
+   "slug": "kombi-yuma-3138",
+   "query": "ремонт техники",
+   "city": "Bakı",
+   "category": "Сантехник",
+   "phone": "+994 50 244 24 68",
+   "wa": "994502442468",
+   "address": "85 Həsən bəy Zərdabi, Bakı 1122, Азербайджан",
+   "rating": 5,
+   "reviews": 5,
+   "maps": "https://maps.google.com/?cid=9183969723251946892&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-21",
+   "loc": [
+    40.395252,
+    49.806384
+   ],
+   "hours": [
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ]
+   ],
+   "district": "Yasamal",
+   "near": "Şəfa Müalicəvi Diaqnostika Mərkəzi I Шафа Лечебно-Диагностический Центр I Shafa Medical Diagnostic Center",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJzWAQEwV9MEAR2wbEis1dgcY": {
+   "id": "ChIJzWAQEwV9MEAR2wbEis1dgcY",
+   "name": "Klakson avto servis",
+   "slug": "klakson-avto-servis-18b8",
+   "query": "автосервис",
+   "city": "Bakı",
+   "category": "Офис компании",
+   "phone": "",
+   "wa": "",
+   "address": "Həsən Salmani, Bakı, Азербайджан",
+   "rating": 5,
+   "reviews": 5,
+   "maps": "https://maps.google.com/?cid=14303817028883187419&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-21",
+   "loc": [
+    40.381826,
+    49.86139
+   ],
+   "district": "Xətai",
+   "near": "M.Ə.Əfəndiyev adına 2 nömrəli Şəhər Klinik Xəstəxanası",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJ95jqfwBjMEAR4pDx0pxDuOI": {
+   "id": "ChIJ95jqfwBjMEAR4pDx0pxDuOI",
+   "name": "SunCars AvtoServis",
+   "slug": "suncars-avtoservis-7cf9",
+   "query": "автосервис",
+   "city": "Bakı",
+   "category": "Ремонт и обслуживание автомобилей",
+   "phone": "+994 10 465 70 70",
+   "wa": "994104657070",
+   "address": "42 Babək Prospekti, Bakı, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=16336881989119480034&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-21",
+   "loc": [
+    40.39197,
+    49.913113
+   ],
+   "hours": [
+    [
+     570,
+     1140
+    ],
+    [
+     570,
+     1140
+    ],
+    [
+     570,
+     1140
+    ],
+    [
+     570,
+     1140
+    ],
+    [
+     570,
+     1140
+    ],
+    [
+     570,
+     1080
+    ],
+    []
+   ],
+   "district": "Xətai",
+   "near": "Kia Babek",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJVbLmJs1jMEARXjNC5MgFaCo": {
+   "id": "ChIJVbLmJs1jMEARXjNC5MgFaCo",
+   "name": "Auto Servis - Land Motors Baku",
+   "slug": "auto-servis-land-motors-baku-b232",
+   "query": "шиномонтаж",
+   "city": "Bakı",
+   "category": "Ремонт и обслуживание автомобилей",
+   "phone": "+994 55 211 14 46",
+   "wa": "994552111446",
+   "address": "8A Albert Aqarunov, Bakı 1022, Азербайджан",
+   "rating": 4.8,
+   "reviews": 6,
+   "maps": "https://maps.google.com/?cid=3055698707552023390&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Instagram",
+   "site_url": "https://instagram.com/land_motors_ns",
+   "added": "2026-12-21",
+   "loc": [
+    40.405289,
+    49.86223
+   ],
+   "hours": [
+    [
+     540,
+     1140
+    ],
+    [
+     540,
+     1140
+    ],
+    [
+     540,
+     1140
+    ],
+    [
+     540,
+     1140
+    ],
+    [
+     540,
+     1140
+    ],
+    [
+     540,
+     1140
+    ],
+    []
+   ],
+   "district": "Nərimanov",
+   "near": "5 nömrəli Şəhər Klinik Xəstəxanası",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJ5bRh06hhMEAR0BJ_fUsDEmE": {
+   "id": "ChIJ5bRh06hhMEAR0BJ_fUsDEmE",
+   "name": "82 Avto Yuma",
+   "slug": "82-avto-yuma-3cd9",
+   "query": "автомойка",
+   "city": "Bakı",
+   "category": "Автомойка",
+   "phone": "+994 50 648 48 49",
+   "wa": "994506484849",
+   "address": "Баку 1050, Азербайджан",
+   "rating": 5,
+   "reviews": 7,
+   "maps": "https://maps.google.com/?cid=6994656794022712016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-21",
+   "loc": [
+    40.436802,
+    50.035127
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Сураханы",
+   "near": "Баку Экспо Центр",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJ-a6CyCt9MEAR77CzCkvVVrg": {
+   "id": "ChIJ-a6CyCt9MEAR77CzCkvVVrg",
+   "name": "Adem Patisserie",
+   "slug": "adem-patisserie-e165",
+   "query": "кондитерская",
+   "city": "Bakı",
+   "category": "Кондитерская",
+   "phone": "+994 55 572 04 04",
+   "wa": "994555720404",
+   "address": "15A Mirəsədulla Mirqasımov, Bakı 1007, Азербайджан",
+   "rating": 4.3,
+   "reviews": 6,
+   "maps": "https://maps.google.com/?cid=13283038669254668527&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Instagram",
+   "site_url": "https://instagram.com/adem.patisserie?igshid=YmMyMTA2M2Y=",
+   "added": "2026-12-21",
+   "loc": [
+    40.39486,
+    49.83634
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Nəsimi",
+   "near": "Referans Poliklinik Nəsimi filialı",
+   "amen": [
+    "card",
+    "takeout"
+   ],
+   "enriched": true
+  },
+  "ChIJS3MNnMZlMEARzgW_s3FZWmk": {
+   "id": "ChIJS3MNnMZlMEARzgW_s3FZWmk",
+   "name": "Telefon temiri Hovsan",
+   "slug": "telefon-temiri-hovsan-172b",
+   "query": "ремонт телефонов",
+   "city": "Bakı",
+   "category": "Магазин",
+   "phone": "+994 55 816 90 09",
+   "wa": "994558169009",
+   "address": "Баку 1089, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=7591478466768209358&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "TikTok",
+   "site_url": "https://www.tiktok.com/@telefon_temiri_hovsan?_r=1&_t=ZS-9BcckFixg4C",
+   "added": "2026-12-21",
+   "loc": [
+    40.360007,
+    50.074565
+   ],
+   "district": "Сураханы",
+   "near": "Hövsan Mall",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJ-699wOGHMEAR0Nw3vzsCAYw": {
+   "id": "ChIJ-699wOGHMEAR0Nw3vzsCAYw",
+   "name": "Old Kennel club",
+   "slug": "old-kennel-club-ede4",
+   "query": "ветеринарная клиника",
+   "city": "Bakı",
+   "category": "Ветеринарные услуги",
+   "phone": "+994 50 979 00 07",
+   "wa": "994509790007",
+   "address": "125d Azadliq Avenue, Nasimi, Baku, Азербайджан",
+   "rating": 5,
+   "reviews": 3,
+   "maps": "https://maps.google.com/?cid=10088347095921056976&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-21",
+   "loc": [
+    40.40421,
+    49.836712
+   ],
+   "hours": [
+    [
+     720,
+     1080
+    ],
+    [
+     720,
+     1080
+    ],
+    [
+     720,
+     1080
+    ],
+    [
+     720,
+     1080
+    ],
+    [
+     720,
+     1080
+    ],
+    [
+     720,
+     1080
+    ],
+    [
+     720,
+     1080
+    ]
+   ],
+   "district": "Narimanov",
+   "near": "City Mansion",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJGXZACwCFMEARALAMv40u3js": {
+   "id": "ChIJGXZACwCFMEARALAMv40u3js",
+   "name": "Arif və Əlinin salonu",
+   "slug": "arif-ve-elinin-salonu-5f36",
+   "query": "барбершоп",
+   "city": "Bakı",
+   "category": "Мужская парикмахерская",
+   "phone": "",
+   "wa": "",
+   "address": "FQ56+V8F, Масазыр, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=4313936679398060032&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-21",
+   "loc": [
+    40.459698,
+    49.760809
+   ],
+   "district": "Absheron",
+   "near": "Kelbecer mektebi",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJdUA9TR9_MEARCYc56zdK5JE": {
+   "id": "ChIJdUA9TR9_MEARCYc56zdK5JE",
+   "name": "Atego777 servis",
+   "slug": "atego777-servis-6bb8",
+   "query": "автосервис",
+   "city": "Bakı",
+   "category": "Ремонт и обслуживание автомобилей",
+   "phone": "+994 55 556 20 56",
+   "wa": "994555562056",
+   "address": "112A City Bypass Road, Bakı, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=10512609034219652873&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-21",
+   "loc": [
+    40.329654,
+    49.765296
+   ],
+   "hours": [
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ]
+   ],
+   "district": "Qaradağ",
+   "near": "MOTO BAKU AZERBAIJAN",
+   "amen": [],
+   "enriched": true
   }
  },
  "cursor": 20,
- "hunt_cursor": 732,
- "nearby_cursor": 2266
+ "hunt_cursor": 759,
+ "nearby_cursor": 2346
 }
