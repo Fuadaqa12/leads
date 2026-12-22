@@ -203201,9 +203201,551 @@
    "near": "MOTO BAKU AZERBAIJAN",
    "amen": [],
    "enriched": true
+  },
+  "ChIJq_WA06Z9MEAR3yq2v3cjarE": {
+   "id": "ChIJq_WA06Z9MEAR3yq2v3cjarE",
+   "name": "Yes Travel Azerbaijan",
+   "slug": "yes-travel-azerbaijan-b8cf",
+   "query": "турагентство",
+   "city": "Bakı",
+   "category": "Турагентство",
+   "phone": "+994 55 667 37 47",
+   "wa": "994556673747",
+   "address": "World Business Center, 53 Səməd Vurğun küçəsi, Bakı 1005, Азербайджан",
+   "rating": 4.2,
+   "reviews": 56,
+   "maps": "https://maps.google.com/?cid=12784069489469041375&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Instagram",
+   "site_url": "https://www.instagram.com/yestravelaz/",
+   "added": "2026-12-22",
+   "loc": [
+    40.378442,
+    49.839984
+   ],
+   "hours": [
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ]
+   ],
+   "district": "Nəsimi",
+   "near": "44 saylı orta məktəb",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJH875l119MEARdz9W9TYDsJI": {
+   "id": "ChIJH875l119MEARdz9W9TYDsJI",
+   "name": "By Parviz Barbershop",
+   "slug": "by-parviz-barbershop-53f9",
+   "query": "барбершоп",
+   "city": "Bakı",
+   "category": "Мужская парикмахерская",
+   "phone": "+994 55 796 61 64",
+   "wa": "994557966164",
+   "address": "Elmlər akademiyası, Ayna Sultanova küç…, Bakı 1005, Азербайджан",
+   "rating": 5,
+   "reviews": 118,
+   "maps": "https://maps.google.com/?cid=10569951860017741687&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Instagram",
+   "site_url": "https://www.instagram.com/barber.by.parviz?igsh=bm5zNmhwb3JkOWhq&utm_source=qr",
+   "added": "2026-12-22",
+   "loc": [
+    40.369151,
+    49.816924
+   ],
+   "hours": [
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ]
+   ],
+   "district": "Yasamal",
+   "near": "Азербайджанский технический университет",
+   "amen": [
+    "parking",
+    "kids"
+   ],
+   "enriched": true
+  },
+  "ChIJcROPct-HMEARHk5POWl7zCA": {
+   "id": "ChIJcROPct-HMEARHk5POWl7zCA",
+   "name": "Saleh Barbershop",
+   "slug": "saleh-barbershop-3252",
+   "query": "барбершоп",
+   "city": "Bakı",
+   "category": "Парикмахерская",
+   "phone": "+994 55 740 22 74",
+   "wa": "994557402274",
+   "address": "9QVR+4HJ, Баку, Азербайджан",
+   "rating": 5,
+   "reviews": 1,
+   "maps": "https://maps.google.com/?cid=2363399596325948958&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-22",
+   "loc": [
+    40.392832,
+    49.791403
+   ],
+   "hours": [
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ]
+   ],
+   "district": "Ясамал",
+   "near": "Bravo",
+   "amen": [
+    "card",
+    "kids"
+   ],
+   "enriched": true
+  },
+  "ChIJWfUl7v9jMEAR_YWUkNRfr3g": {
+   "id": "ChIJWfUl7v9jMEAR_YWUkNRfr3g",
+   "name": "СТО профилактория",
+   "slug": "sto-profilaktoriya-f6d8",
+   "query": "автосервис",
+   "city": "Bakı",
+   "category": "Ремонт и обслуживание автомобилей",
+   "phone": "",
+   "wa": "",
+   "address": "9XR8+JQ9, Баку, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=8696274772039075325&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-22",
+   "loc": [
+    40.391542,
+    49.96698
+   ],
+   "district": "Хатаинский район",
+   "near": "Şur",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJW-kGknF9MEARJZ9Q6TJ4PUg": {
+   "id": "ChIJW-kGknF9MEARJZ9Q6TJ4PUg",
+   "name": "CarCare",
+   "slug": "carcare-1d6a",
+   "query": "автомойка",
+   "city": "Bakı",
+   "category": "Ремонт и обслуживание автомобилей",
+   "phone": "+994 50 244 43 33",
+   "wa": "994502444333",
+   "address": "49 Xəqani, Bakı 1000, Азербайджан",
+   "rating": 3.8,
+   "reviews": 6,
+   "maps": "https://maps.google.com/?cid=5205448904368234277&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-22",
+   "loc": [
+    40.376177,
+    49.852813
+   ],
+   "hours": [
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ]
+   ],
+   "district": "Səbail",
+   "near": "Republican Endocrinology Center",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJG4hHTwB9MEARnEImnZgNw6M": {
+   "id": "ChIJG4hHTwB9MEARnEImnZgNw6M",
+   "name": "Mokcup Coffee",
+   "slug": "mokcup-coffee-76b9",
+   "query": "кафе",
+   "city": "Bakı",
+   "category": "Кофейня",
+   "phone": "+994 50 500 99 64",
+   "wa": "994505009964",
+   "address": "9VJ8+V7V, Sergey Senyuşkin, Bakı, Азербайджан",
+   "rating": 4.9,
+   "reviews": 169,
+   "maps": "https://maps.google.com/?cid=11800290397763551900&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-22",
+   "loc": [
+    40.382233,
+    49.86567
+   ],
+   "hours": [
+    [
+     450,
+     1380
+    ],
+    [
+     450,
+     1380
+    ],
+    [
+     450,
+     1380
+    ],
+    [
+     450,
+     1380
+    ],
+    [
+     450,
+     1380
+    ],
+    [
+     450,
+     1380
+    ],
+    [
+     450,
+     1380
+    ]
+   ],
+   "district": "Xətai",
+   "near": "Leyla Medical Center",
+   "amen": [
+    "card",
+    "parking",
+    "delivery",
+    "takeout",
+    "terrace",
+    "kids",
+    "reserve",
+    "breakfast",
+    "wheelchair"
+   ],
+   "enriched": true
+  },
+  "ChIJsSxGGih9MEARr-zO8xrrbcM": {
+   "id": "ChIJsSxGGih9MEARr-zO8xrrbcM",
+   "name": "Safa Cake & Bakery - Nərimanov filialı",
+   "slug": "safa-cake-bakery-nerimanov-filiali-f9fc",
+   "query": "пекарня",
+   "city": "Bakı",
+   "category": "Магазин тортов",
+   "phone": "+994 99 444 09 07",
+   "wa": "994994440907",
+   "address": "54 Ağa Nemətulla, Bakı, Азербайджан",
+   "rating": 4.2,
+   "reviews": 18,
+   "maps": "https://maps.google.com/?cid=14082170110849510575&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+   "site": "Instagram",
+   "site_url": "https://www.instagram.com/safa_cakebakery/",
+   "added": "2026-12-22",
+   "loc": [
+    40.405394,
+    49.870136
+   ],
+   "hours": [
+    [
+     420,
+     1350
+    ],
+    [
+     420,
+     1350
+    ],
+    [
+     420,
+     1350
+    ],
+    [
+     420,
+     1350
+    ],
+    [
+     420,
+     1350
+    ],
+    [
+     420,
+     1350
+    ],
+    [
+     420,
+     1350
+    ]
+   ],
+   "district": "Nərimanov",
+   "near": "Secondary school 212",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJU7wjeoNjMEARv1qOQ0Fhytc": {
+   "id": "ChIJU7wjeoNjMEARv1qOQ0Fhytc",
+   "name": "010 Store Safa İstehsalat Mərkəzi",
+   "slug": "010-store-safa-i-stehsalat-merkezi-e7bc",
+   "query": "пекарня",
+   "city": "Bakı",
+   "category": "Пекарня",
+   "phone": "+994 99 200 12 12",
+   "wa": "994992001212",
+   "address": "20 Yanvar street, Bakı, Азербайджан",
+   "rating": 5,
+   "reviews": 14,
+   "maps": "https://maps.google.com/?cid=15549347596384230079&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+   "site": "Instagram",
+   "site_url": "https://www.instagram.com/safa_cakebakery/",
+   "added": "2026-12-22",
+   "loc": [
+    40.410878,
+    49.808034
+   ],
+   "hours": [
+    [
+     420,
+     1350
+    ],
+    [
+     420,
+     1350
+    ],
+    [
+     420,
+     1350
+    ],
+    [
+     420,
+     1350
+    ],
+    [
+     420,
+     1350
+    ],
+    [
+     420,
+     1350
+    ],
+    [
+     420,
+     1350
+    ]
+   ],
+   "district": "Nəsimi",
+   "near": "211 Nömrəli tam orta məktəb",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJa-ByYfZjMEARCpXWVuVf9sk": {
+   "id": "ChIJa-ByYfZjMEARCpXWVuVf9sk",
+   "name": "Safa Cake & Bakery - 9-cu Mikrorayon filialı",
+   "slug": "safa-cake-bakery-9-cu-mikrorayon-filiali-ff02",
+   "query": "пекарня",
+   "city": "Bakı",
+   "category": "Магазин тортов",
+   "phone": "+994 99 444 09 05",
+   "wa": "994994440905",
+   "address": "61A Mir Cəlal, Bakı, Азербайджан",
+   "rating": 3,
+   "reviews": 4,
+   "maps": "https://maps.google.com/?cid=14552924684503389450&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+   "site": "Instagram",
+   "site_url": "https://www.instagram.com/safa_cakebakery/",
+   "added": "2026-12-22",
+   "loc": [
+    40.419399,
+    49.811879
+   ],
+   "hours": [
+    [
+     540,
+     1140
+    ],
+    [
+     540,
+     1140
+    ],
+    [
+     540,
+     1140
+    ],
+    [
+     540,
+     1140
+    ],
+    [
+     540,
+     1140
+    ],
+    [
+     540,
+     1140
+    ],
+    [
+     540,
+     1140
+    ]
+   ],
+   "district": "",
+   "near": "Медицинский Центр \"ELMED\"",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJSRzK4Jx9MEARv_2T4n4Ifm8": {
+   "id": "ChIJSRzK4Jx9MEARv_2T4n4Ifm8",
+   "name": "Lorenzo Safa",
+   "slug": "lorenzo-safa-5c3a",
+   "query": "пекарня",
+   "city": "Bakı",
+   "category": "Магазин мебели",
+   "phone": "+994 99 444 09 01",
+   "wa": "994994440901",
+   "address": "45H Asif Məhərrəmov, Bakı, Азербайджан",
+   "rating": 3,
+   "reviews": 2,
+   "maps": "https://maps.google.com/?cid=8033868126335794623&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+   "site": "Instagram",
+   "site_url": "https://www.instagram.com/safa_cakebakery/",
+   "added": "2026-12-22",
+   "loc": [
+    40.409884,
+    49.807102
+   ],
+   "hours": [
+    [
+     420,
+     1350
+    ],
+    [
+     420,
+     1350
+    ],
+    [
+     420,
+     1350
+    ],
+    [
+     420,
+     1350
+    ],
+    [
+     420,
+     1350
+    ],
+    [
+     420,
+     1350
+    ],
+    [
+     420,
+     1350
+    ]
+   ],
+   "district": "Nəsimi",
+   "near": "211 Nömrəli tam orta məktəb",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
   }
  },
  "cursor": 10,
- "hunt_cursor": 759,
- "nearby_cursor": 2346
+ "hunt_cursor": 786,
+ "nearby_cursor": 2426
 }
