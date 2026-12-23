@@ -203743,9 +203743,514 @@
     "card"
    ],
    "enriched": true
+  },
+  "ChIJlyHjVwB9MEARh7aaqz3RvpQ": {
+   "id": "ChIJlyHjVwB9MEARh7aaqz3RvpQ",
+   "name": "Artebaku | Foto Studio",
+   "slug": "artebaku-foto-studio-d2e9",
+   "query": "фотостудия",
+   "city": "Bakı",
+   "category": "Услуги",
+   "phone": "+994 70 614 10 11",
+   "wa": "994706141011",
+   "address": "32 Məmməd Arif, Bakı, Азербайджан",
+   "rating": 4.7,
+   "reviews": 10,
+   "maps": "https://maps.google.com/?cid=10718234225990612615&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-23",
+   "loc": [
+    40.393063,
+    49.880441
+   ],
+   "hours": [
+    [
+     600,
+     1080
+    ],
+    [
+     600,
+     1080
+    ],
+    [
+     600,
+     1080
+    ],
+    [
+     600,
+     1080
+    ],
+    [
+     600,
+     1080
+    ],
+    [
+     600,
+     1080
+    ],
+    [
+     600,
+     1080
+    ]
+   ],
+   "district": "Nərimanov",
+   "near": "Zəfəran Hospital",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJY2NVCJx9MEARlU3N07yysbc": {
+   "id": "ChIJY2NVCJx9MEARlU3N07yysbc",
+   "name": "Qaya Qala Residence",
+   "slug": "qaya-qala-residence-049e",
+   "query": "ремонт квартир",
+   "city": "Bakı",
+   "category": "Жилое здание",
+   "phone": "+994 50 277 99 39",
+   "wa": "994502779939",
+   "address": "9VQ3+GWC, Баку 1000, Азербайджан",
+   "rating": 4.4,
+   "reviews": 15,
+   "maps": "https://maps.google.com/?cid=13236557303895641493&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-23",
+   "loc": [
+    40.388816,
+    49.854759
+   ],
+   "hours": [
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     570,
+     900
+    ],
+    [
+     600,
+     900
+    ]
+   ],
+   "district": "Нариманов",
+   "near": "СРЕДНЯЯ ШКОЛА №177",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJ7a2zoPR9MEAR7dMHLRsiSjc": {
+   "id": "ChIJ7a2zoPR9MEAR7dMHLRsiSjc",
+   "name": "Serenity Haven Massage & Spa",
+   "slug": "serenity-haven-massage-spa-7c23",
+   "query": "массаж",
+   "city": "Bakı",
+   "category": "Спа-массаж",
+   "phone": "+994 55 238 52 88",
+   "wa": "994552385288",
+   "address": "1nd floor, Parkway Hotel, 25-31 Cəfər Cabbarlı küçəsi, Bakı 1065, Азербайджан",
+   "rating": 5,
+   "reviews": 6,
+   "maps": "https://maps.google.com/?cid=3984034320477574125&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-23",
+   "loc": [
+    40.381979,
+    49.829616
+   ],
+   "hours": [
+    [
+     540,
+     1620
+    ],
+    [
+     540,
+     1620
+    ],
+    [
+     540,
+     1620
+    ],
+    [
+     540,
+     1620
+    ],
+    [
+     540,
+     1620
+    ],
+    [
+     540,
+     1620
+    ],
+    [
+     540,
+     1620
+    ]
+   ],
+   "district": "Yasamal",
+   "near": "Amber Hotel",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJ114KQUp9MEARgsst1LFwZ9s": {
+   "id": "ChIJ114KQUp9MEARgsst1LFwZ9s",
+   "name": "Massage House Spa Baku",
+   "slug": "massage-house-spa-baku-7413",
+   "query": "массаж",
+   "city": "Bakı",
+   "category": "Спа-массаж",
+   "phone": "+994 50 538 81 85",
+   "wa": "994505388185",
+   "address": "3-11 Haji Zeynalabdin Taghiyev St, Baku 1005, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=15809728925978708866&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-23",
+   "loc": [
+    40.369723,
+    49.839741
+   ],
+   "district": "Sabayil",
+   "near": "Бакинский бульвар",
+   "amen": [
+    "card",
+    "parking",
+    "wheelchair"
+   ],
+   "enriched": true
+  },
+  "ChIJv3XVVtF9MEARJTCTIY-OB28": {
+   "id": "ChIJv3XVVtF9MEARJTCTIY-OB28",
+   "name": "Boho Spa Pilates",
+   "slug": "boho-spa-pilates-62e0",
+   "query": "спа салон",
+   "city": "Bakı",
+   "category": "Спа-салон",
+   "phone": "+994 10 400 20 20",
+   "wa": "994104002020",
+   "address": "135 İsmayıl bəy Qutqaşınlı, Bakı 1073, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=8000520008441737253&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-23",
+   "loc": [
+    40.381602,
+    49.819472
+   ],
+   "hours": [
+    [
+     600,
+     1380
+    ],
+    [
+     600,
+     1380
+    ],
+    [
+     600,
+     1380
+    ],
+    [
+     600,
+     1380
+    ],
+    [
+     600,
+     1380
+    ],
+    [
+     600,
+     1380
+    ],
+    [
+     600,
+     1380
+    ]
+   ],
+   "district": "Yasamal",
+   "near": "Азербайджанский Государственный Педагогический Колледж",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJv0Ns4cR9MEAR01v7TPEf-pQ": {
+   "id": "ChIJv0Ns4cR9MEAR01v7TPEf-pQ",
+   "name": "Baku Servis",
+   "slug": "baku-servis-7ca0",
+   "query": "ремонт техники",
+   "city": "Bakı",
+   "category": "Услуги",
+   "phone": "+994 70 716 41 42",
+   "wa": "994707164142",
+   "address": "Baku Servis, Inam Telcom, Bakı 1038, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=10734927783030119379&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-23",
+   "loc": [
+    40.470978,
+    49.924901
+   ],
+   "hours": [
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ],
+    [
+     540,
+     1380
+    ]
+   ],
+   "district": "Sabunçu",
+   "near": "AL market",
+   "amen": [
+    "parking"
+   ],
+   "enriched": true
+  },
+  "ChIJDSJ2QJxjMEARZA-p6OYfVEk": {
+   "id": "ChIJDSJ2QJxjMEARZA-p6OYfVEk",
+   "name": "Master Servis Merkezi",
+   "slug": "master-servis-merkezi-729f",
+   "query": "ремонт техники",
+   "city": "Bakı",
+   "category": "ремонт техники",
+   "phone": "+994 70 881 01 69",
+   "wa": "994708810169",
+   "address": "105 Shirin Mirzayev, Bakı 1002, Азербайджан",
+   "rating": 4.4,
+   "reviews": 21,
+   "maps": "https://maps.google.com/?cid=5283883339418767204&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Facebook",
+   "site_url": "https://www.facebook.com/Master-Servis-M%C9%99rk%C9%99zi-379845048791056/",
+   "added": "2026-12-23",
+   "loc": [
+    40.41684,
+    49.936286
+   ],
+   "hours": [
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1260
+    ]
+   ],
+   "district": "Nizami rayonu",
+   "near": "Мемориал",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJ1zNPAY59MEARekpLUE31LV8": {
+   "id": "ChIJ1zNPAY59MEARekpLUE31LV8",
+   "name": "Fermenta-lab LLC",
+   "slug": "fermenta-lab-llc-c50b",
+   "query": "кейтеринг",
+   "city": "Bakı",
+   "category": "Продукты питания",
+   "phone": "+994 50 295 05 85",
+   "wa": "994502950585",
+   "address": "дом 2P, кв. 187 ул. Рамиза Гулиева, Bakı 1123, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=6858407519963531898&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-23",
+   "loc": [
+    40.36915,
+    49.937212
+   ],
+   "hours": [
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     600,
+     900
+    ],
+    []
+   ],
+   "district": "Xətai",
+   "near": "Rahat Market",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJkdjkrFyHMEARthbT_lHXnY0": {
+   "id": "ChIJkdjkrFyHMEARthbT_lHXnY0",
+   "name": "Car-Store-Tuning",
+   "slug": "car-store-tuning-0c23",
+   "query": "шиномонтаж",
+   "city": "Bakı",
+   "category": "Ремонт и обслуживание автомобилей",
+   "phone": "+994 77 616 11 11",
+   "wa": "994776161111",
+   "address": "Sovkət Məmmədova, 57 Sövkət Məmmədova, Bakı, Азербайджан",
+   "rating": 5,
+   "reviews": 1,
+   "maps": "https://maps.google.com/?cid=10204549077858981558&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-23",
+   "loc": [
+    40.422362,
+    49.844469
+   ],
+   "hours": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Binəqədi",
+   "near": "248 Saylı tam orta məktəb",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJ52ONHABjMEARh2miTdNFVHY": {
+   "id": "ChIJ52ONHABjMEARh2miTdNFVHY",
+   "name": "Gül Salonu",
+   "slug": "gul-salonu-0ab1",
+   "query": "цветочный магазин",
+   "city": "Bakı",
+   "category": "Цветочный магазин",
+   "phone": "",
+   "wa": "",
+   "address": "CXJP+5W6, Баку, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=8526516768362097031&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-23",
+   "loc": [
+    40.430425,
+    49.987242
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Сураханы",
+   "near": "87 saylı tam orta məktəb",
+   "amen": [],
+   "enriched": true
   }
  },
  "cursor": 20,
- "hunt_cursor": 786,
- "nearby_cursor": 2426
+ "hunt_cursor": 813,
+ "nearby_cursor": 2506
 }
