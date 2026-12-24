@@ -204248,9 +204248,233 @@
    "near": "87 saylı tam orta məktəb",
    "amen": [],
    "enriched": true
+  },
+  "ChIJ8fcqNgB9MEARNLojx9jMeaU": {
+   "id": "ChIJ8fcqNgB9MEARNLojx9jMeaU",
+   "name": "Telefon Ustasi",
+   "slug": "telefon-ustasi-d896",
+   "query": "ремонт телефонов",
+   "city": "Bakı",
+   "category": "Услуги",
+   "phone": "+994 70 600 69 77",
+   "wa": "994706006977",
+   "address": "9RHX+28J, Azadlıq Prospekti, Bakı, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=11923786719866108468&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Instagram",
+   "site_url": "https://www.instagram.com/_telefon_temiri_baku?avpt=cDRzdG8zdHdyZ29q",
+   "added": "2026-12-24",
+   "loc": [
+    40.377595,
+    49.848277
+   ],
+   "hours": [
+    [
+     660,
+     1200
+    ],
+    [
+     660,
+     1200
+    ],
+    [
+     660,
+     1200
+    ],
+    [
+     660,
+     1200
+    ],
+    [
+     660,
+     1200
+    ],
+    [
+     660,
+     1200
+    ],
+    [
+     660,
+     1200
+    ]
+   ],
+   "district": "Nəsimi",
+   "near": "Азербайджанский Государственный Университет Нефти И Промышленности",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJy8O-l7p9MEARB6DCWcjAjOg": {
+   "id": "ChIJy8O-l7p9MEARB6DCWcjAjOg",
+   "name": "EuroHome Merkez",
+   "slug": "eurohome-merkez-e791",
+   "query": "мебель на заказ",
+   "city": "Bakı",
+   "category": "Рынок",
+   "phone": "+994 51 786 55 55",
+   "wa": "994517865555",
+   "address": "9RMX+7VR, Təbriz, Bakı, Азербайджан",
+   "rating": 4.3,
+   "reviews": 18,
+   "maps": "https://maps.google.com/?cid=16756980280270692359&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-24",
+   "loc": [
+    40.38324,
+    49.849647
+   ],
+   "hours": [
+    [
+     480,
+     1200
+    ],
+    [
+     480,
+     1200
+    ],
+    [
+     480,
+     1200
+    ],
+    [
+     480,
+     1200
+    ],
+    [
+     480,
+     1200
+    ],
+    [
+     480,
+     1200
+    ],
+    [
+     480,
+     1200
+    ]
+   ],
+   "district": "Nərimanov",
+   "near": "28 May",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJiY1Qu8RhMEAR9UEl7J55_aY": {
+   "id": "ChIJiY1Qu8RhMEAR9UEl7J55_aY",
+   "name": "Barama Academy",
+   "slug": "barama-academy-46e6",
+   "query": "курсы английского",
+   "city": "Bakı",
+   "category": "Учебное заведение",
+   "phone": "+994 99 357 17 17",
+   "wa": "994993571717",
+   "address": "Баку, Азербайджан",
+   "rating": 5,
+   "reviews": 2,
+   "maps": "https://maps.google.com/?cid=12032907502877491701&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-24",
+   "loc": [
+    40.450422,
+    50.090328
+   ],
+   "hours": [
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ]
+   ],
+   "district": "Бина",
+   "near": "29 nömrəli Birləşmiş Şəhər Xəstəxanası",
+   "amen": [
+    "parking"
+   ],
+   "enriched": true
+  },
+  "ChIJnW_AfgBlMEARnLCy34ArZb0": {
+   "id": "ChIJnW_AfgBlMEARnLCy34ArZb0",
+   "name": "Deluxe lazer",
+   "slug": "deluxe-lazer-3d50",
+   "query": "салон красоты",
+   "city": "Bakı",
+   "category": "Медицинская клиника",
+   "phone": "+994 77 735 45 25",
+   "wa": "994777354525",
+   "address": "9XGH+M74, Баку, Азербайджан",
+   "rating": 5,
+   "reviews": 1,
+   "maps": "https://maps.google.com/?cid=13647362078324994204&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-24",
+   "loc": [
+    40.376534,
+    49.978356
+   ],
+   "hours": [
+    [
+     660,
+     1200
+    ],
+    [
+     660,
+     1200
+    ],
+    [
+     660,
+     1200
+    ],
+    [
+     660,
+     1200
+    ],
+    [
+     660,
+     1200
+    ],
+    [
+     660,
+     1200
+    ],
+    [
+     660,
+     1200
+    ]
+   ],
+   "district": "Сураханы",
+   "near": "BALLI Super Market",
+   "amen": [],
+   "enriched": true
   }
  },
  "cursor": 10,
- "hunt_cursor": 813,
- "nearby_cursor": 2506
+ "hunt_cursor": 840,
+ "nearby_cursor": 2586
 }
