@@ -204472,9 +204472,396 @@
    "near": "BALLI Super Market",
    "amen": [],
    "enriched": true
+  },
+  "ChIJgSYkR5ZjMEAR7P2xRoMKx2w": {
+   "id": "ChIJgSYkR5ZjMEAR7P2xRoMKx2w",
+   "name": "AKAY AUTO",
+   "slug": "akay-auto-fbef",
+   "query": "автосервис",
+   "city": "Bakı",
+   "category": "Ремонт и обслуживание автомобилей",
+   "phone": "+994 55 743 14 31",
+   "wa": "994557431431",
+   "address": "93A Gənclik küçəsi, Bakı, Азербайджан",
+   "rating": 3.5,
+   "reviews": 15,
+   "maps": "https://maps.google.com/?cid=7838245235404701164&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-25",
+   "loc": [
+    40.410306,
+    49.964636
+   ],
+   "hours": [
+    [
+     540,
+     1020
+    ],
+    [
+     540,
+     1020
+    ],
+    [
+     540,
+     1020
+    ],
+    [
+     540,
+     1020
+    ],
+    [
+     540,
+     1020
+    ],
+    [
+     540,
+     1020
+    ],
+    [
+     540,
+     1020
+    ]
+   ],
+   "district": "",
+   "near": "Kaspi Liseyi (Bakıxanov)",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJQUvJPJdjMEARV7PF5VZ6Ag8": {
+   "id": "ChIJQUvJPJdjMEARV7PF5VZ6Ag8",
+   "name": "Taganrog AvtoServis",
+   "slug": "taganrog-avtoservis-f689",
+   "query": "автосервис",
+   "city": "Bakı",
+   "category": "Ремонт и обслуживание автомобилей",
+   "phone": "+994 50 847 00 20",
+   "wa": "994508470020",
+   "address": "Ниапол 10, Bakı, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=1081561374163055447&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-25",
+   "loc": [
+    40.380444,
+    49.958815
+   ],
+   "hours": [
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ]
+   ],
+   "district": "Xətai",
+   "near": "UltraMed Tibb Mərkəzi",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJkwM-AhN9MEARMz5IWV321DE": {
+   "id": "ChIJkwM-AhN9MEARMz5IWV321DE",
+   "name": "PAUL Caspian",
+   "slug": "paul-caspian-baeb",
+   "query": "кондитерская",
+   "city": "Bakı",
+   "category": "Ресторан",
+   "phone": "",
+   "wa": "",
+   "address": "44 Cəfər Cabbarlı küçəsi, Bakı, Азербайджан",
+   "rating": 4.1,
+   "reviews": 74,
+   "maps": "https://maps.google.com/?cid=3590765683711426099&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-25",
+   "loc": [
+    40.385385,
+    49.828643
+   ],
+   "hours": [
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ]
+   ],
+   "district": "Yasamal",
+   "near": "Азербайджанский Государственный Экономический Университет",
+   "amen": [
+    "card",
+    "kids",
+    "reserve",
+    "breakfast"
+   ],
+   "enriched": true
+  },
+  "ChIJmUCj5k19MEARc17TpzAgwIk": {
+   "id": "ChIJmUCj5k19MEARc17TpzAgwIk",
+   "name": "OK Mobile Dilare Eliyeva",
+   "slug": "ok-mobile-dilare-eliyeva-4930",
+   "query": "ремонт телефонов",
+   "city": "Bakı",
+   "category": "ремонт телефонов",
+   "phone": "+994 50 746 66 66",
+   "wa": "994507466666",
+   "address": "9RGV+H6J, Dilarə Əliyeva Küçəsi, Bakı, Азербайджан",
+   "rating": 4.4,
+   "reviews": 7,
+   "maps": "https://maps.google.com/?cid=9925968972070739571&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-25",
+   "loc": [
+    40.376473,
+    49.843007
+   ],
+   "district": "Nəsimi",
+   "near": "\"АФ Молл\" торговый центр",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJC2fdXrWHMEARebsw3EJIOBE": {
+   "id": "ChIJC2fdXrWHMEARebsw3EJIOBE",
+   "name": "KAS STUDIO",
+   "slug": "kas-studio-5879",
+   "query": "фотостудия",
+   "city": "Bakı",
+   "category": "Визажист",
+   "phone": "",
+   "wa": "",
+   "address": "286 Братьев Мардановых, Bakı, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=1240821149339794297&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-25",
+   "loc": [
+    40.400363,
+    49.830252
+   ],
+   "district": "Nərimanov",
+   "near": "Avrasiya Hospital",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJGbDQJw19MEARHcngfvUY1h4": {
+   "id": "ChIJGbDQJw19MEARHcngfvUY1h4",
+   "name": "İbrahim kabab evi",
+   "slug": "i-brahim-kabab-evi-2adf",
+   "query": "доставка еды",
+   "city": "Bakı",
+   "category": "Фастфуд",
+   "phone": "",
+   "wa": "",
+   "address": "9RFQ+H65, Баку 1005, Азербайджан",
+   "rating": 4,
+   "reviews": 274,
+   "maps": "https://maps.google.com/?cid=2221990908828633373&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-25",
+   "loc": [
+    40.373894,
+    49.838104
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Насиминский район",
+   "near": "International Medical Center 1",
+   "amen": [
+    "card",
+    "takeout",
+    "terrace",
+    "kids"
+   ],
+   "enriched": true
+  },
+  "ChIJLRxkIoRlMEARqXmO46oTnnA": {
+   "id": "ChIJLRxkIoRlMEARqXmO46oTnnA",
+   "name": "Dəmirçi_Rəngsaz",
+   "slug": "demirci-rengsaz-8444",
+   "query": "автосервис",
+   "city": "Bakı",
+   "category": "Ремонт и обслуживание автомобилей",
+   "phone": "+994 77 324 07 20",
+   "wa": "994773240720",
+   "address": "Говсаны, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=8114945203251345833&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-25",
+   "loc": [
+    40.348559,
+    49.996548
+   ],
+   "district": "Хатаинский район",
+   "near": "Qum adası yolu 2",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJ12fA9sJlMEARpQdA5qN_jV0": {
+   "id": "ChIJ12fA9sJlMEARpQdA5qN_jV0",
+   "name": "Bufer Təmiri,",
+   "slug": "bufer-temiri-7f22",
+   "query": "автосервис",
+   "city": "Bakı",
+   "category": "Ремонт и обслуживание автомобилей",
+   "phone": "+994 77 324 07 20",
+   "wa": "994773240720",
+   "address": "Qum adası, Bakı, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=6741184559162853285&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-25",
+   "loc": [
+    40.348692,
+    49.996805
+   ],
+   "district": "",
+   "near": "Qum adası yolu 2",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJ0b0tHwCJMEAR-2xm_or3aTY": {
+   "id": "ChIJ0b0tHwCJMEAR-2xm_or3aTY",
+   "name": "VALEH YAĞLAMA MƏRKƏZİ",
+   "slug": "valeh-yaglama-merkezi-c181",
+   "query": "автосервис",
+   "city": "Bakı",
+   "category": "Ремонт и обслуживание автомобилей",
+   "phone": "+994 50 692 49 40",
+   "wa": "994506924940",
+   "address": "28 May, Bakı, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=3920937126948400379&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-25",
+   "loc": [
+    40.480886,
+    49.855177
+   ],
+   "hours": [
+    [
+     540,
+     1260
+    ],
+    [
+     540,
+     1260
+    ],
+    [
+     540,
+     1260
+    ],
+    [
+     540,
+     1260
+    ],
+    [
+     540,
+     1260
+    ],
+    [
+     540,
+     1260
+    ],
+    [
+     540,
+     1260
+    ]
+   ],
+   "district": "",
+   "near": "Dürüm House",
+   "amen": [],
+   "enriched": true
   }
  },
  "cursor": 20,
- "hunt_cursor": 840,
- "nearby_cursor": 2586
+ "hunt_cursor": 867,
+ "nearby_cursor": 2666
 }
