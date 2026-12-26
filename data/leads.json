@@ -204859,9 +204859,146 @@
    "near": "Dürüm House",
    "amen": [],
    "enriched": true
+  },
+  "ChIJMaqWXPB9MEARtPnNz9tVXU0": {
+   "id": "ChIJMaqWXPB9MEARtPnNz9tVXU0",
+   "name": "Leziz kulinariya sahil",
+   "slug": "leziz-kulinariya-sahil-7bea",
+   "query": "кейтеринг",
+   "city": "Bakı",
+   "category": "Кейтеринг",
+   "phone": "+994 70 478 68 69",
+   "wa": "994704786869",
+   "address": "ev 5 Azadlıq Prospekti, Bakı 1001, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=5574706316327123380&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-26",
+   "loc": [
+    40.374267,
+    49.850058
+   ],
+   "hours": [
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1350
+    ],
+    [
+     480,
+     1320
+    ]
+   ],
+   "district": "Səbail",
+   "near": "Классическая гимназия № 160",
+   "amen": [
+    "delivery"
+   ],
+   "enriched": true
+  },
+  "ChIJaTKVVwBjMEARnkZZpgKTPxc": {
+   "id": "ChIJaTKVVwBjMEARnkZZpgKTPxc",
+   "name": "Сюзи Бьюти",
+   "slug": "syuzi-byuti-e9fd",
+   "query": "салон красоты",
+   "city": "Bakı",
+   "category": "Салон красоты",
+   "phone": "",
+   "wa": "",
+   "address": "CW8H+C2C, Баку, Азербайджан",
+   "rating": 4.9,
+   "reviews": 29,
+   "maps": "https://maps.google.com/?cid=1675219225995200158&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-26",
+   "loc": [
+    40.415984,
+    49.933135
+   ],
+   "hours": [
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ]
+   ],
+   "district": "Низаминский район",
+   "near": "Avas Academy",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJJdzzLgCFMEARkKVzJYKENJg": {
+   "id": "ChIJJdzzLgCFMEARkKVzJYKENJg",
+   "name": "Cake_ world",
+   "slug": "cake-world-4737",
+   "query": "пекарня",
+   "city": "Bakı",
+   "category": "Пекарня",
+   "phone": "",
+   "wa": "",
+   "address": "FQ99+82J, Bayram Hümmətov, Masazır, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=10967536687062951312&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-26",
+   "loc": [
+    40.468343,
+    49.767508
+   ],
+   "district": "Absheron",
+   "near": "6 nömrəli məktəb",
+   "amen": [],
+   "enriched": true
   }
  },
  "cursor": 10,
- "hunt_cursor": 867,
- "nearby_cursor": 2666
+ "hunt_cursor": 894,
+ "nearby_cursor": 2746
 }
