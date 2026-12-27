@@ -204996,9 +204996,183 @@
    "near": "6 nömrəli məktəb",
    "amen": [],
    "enriched": true
+  },
+  "ChIJ18nInjt9MEAR0ZXCUbwRJrM": {
+   "id": "ChIJ18nInjt9MEAR0ZXCUbwRJrM",
+   "name": "Samrat Indian Restaurant & Bar",
+   "slug": "samrat-indian-restaurant-bar-219a",
+   "query": "доставка еды",
+   "city": "Bakı",
+   "category": "Ресторан индийской кухни",
+   "phone": "+994 50 486 81 83",
+   "wa": "994504868183",
+   "address": "76E XAQANI STREET, Bakı 1010, Азербайджан",
+   "rating": 4.8,
+   "reviews": 628,
+   "maps": "https://maps.google.com/?cid=12909024882427336145&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-27",
+   "loc": [
+    40.375685,
+    49.852337
+   ],
+   "hours": [
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ],
+    [
+     480,
+     1380
+    ]
+   ],
+   "district": "Səbail",
+   "near": "Empire Hotel",
+   "amen": [
+    "card",
+    "parking",
+    "delivery",
+    "takeout",
+    "kids",
+    "reserve",
+    "breakfast"
+   ],
+   "enriched": true
+  },
+  "ChIJI-H0Vmd9MEARn07tmUEkfGw": {
+   "id": "ChIJI-H0Vmd9MEARn07tmUEkfGw",
+   "name": "Luna Travel Agency",
+   "slug": "luna-travel-agency-cb6e",
+   "query": "турагентство",
+   "city": "Bakı",
+   "category": "Информационно-туристический центр",
+   "phone": "+994 55 444 33 22",
+   "wa": "994554443322",
+   "address": "7A Təbriz, Bakı, Азербайджан",
+   "rating": 5,
+   "reviews": 1,
+   "maps": "https://maps.google.com/?cid=7817162917382278815&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-27",
+   "loc": [
+    40.384949,
+    49.850625
+   ],
+   "district": "Nərimanov",
+   "near": "Bolmart | Təbriz",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJvfmrVAB9MEARy3BcCW6gIwU": {
+   "id": "ChIJvfmrVAB9MEARy3BcCW6gIwU",
+   "name": "Azinko Avtoyuma",
+   "slug": "azinko-avtoyuma-38cc",
+   "query": "автомойка",
+   "city": "Bakı",
+   "category": "Автомойка",
+   "phone": "",
+   "wa": "",
+   "address": "1-st floor 3-rd building, 26a, 1956, 1989, block, AZ1052 Aliyar Aliyev, Baku, Азербайджан",
+   "rating": 5,
+   "reviews": 1,
+   "maps": "https://maps.google.com/?cid=370315988838412491&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-27",
+   "loc": [
+    40.407467,
+    49.875694
+   ],
+   "district": "Narimanov",
+   "near": "Beauty Palace anti-age clinic",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJPxm-TQB9MEARjj-3HtX5uN8": {
+   "id": "ChIJPxm-TQB9MEARjj-3HtX5uN8",
+   "name": "Belgian Chocolate & Coffee - Sahil",
+   "slug": "belgian-chocolate-coffee-sahil-41cb",
+   "query": "кондитерская",
+   "city": "Bakı",
+   "category": "Кофейня",
+   "phone": "+994 99 879 77 07",
+   "wa": "994998797707",
+   "address": "9RFX+RF6, Əfzələddin Xaqani, Bakı, Азербайджан",
+   "rating": 4.8,
+   "reviews": 364,
+   "maps": "https://maps.google.com/?cid=16120909559911366542&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-27",
+   "loc": [
+    40.374646,
+    49.848551
+   ],
+   "hours": [
+    [
+     480,
+     1440
+    ],
+    [
+     480,
+     1440
+    ],
+    [
+     480,
+     1440
+    ],
+    [
+     480,
+     1440
+    ],
+    [
+     480,
+     1440
+    ],
+    [
+     480,
+     1440
+    ],
+    [
+     480,
+     1440
+    ]
+   ],
+   "district": "Səbail",
+   "near": "Азербайджанский государственный педагогический университет",
+   "amen": [
+    "card",
+    "parking",
+    "delivery",
+    "takeout",
+    "kids"
+   ],
+   "enriched": true
   }
  },
  "cursor": 20,
- "hunt_cursor": 894,
- "nearby_cursor": 2746
+ "hunt_cursor": 921,
+ "nearby_cursor": 2826
 }
