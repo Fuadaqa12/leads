@@ -205652,9 +205652,237 @@
    "near": "Центральный ботанический сад",
    "amen": [],
    "enriched": true
+  },
+  "ChIJ5SpA20Z_MEARkKcfBzvFAmo": {
+   "id": "ChIJ5SpA20Z_MEARkKcfBzvFAmo",
+   "name": "AVTO QRANAT MƏRKƏZİ",
+   "slug": "avto-qranat-merkezi-0bc2",
+   "query": "шиномонтаж",
+   "city": "Bakı",
+   "category": "Ремонт и обслуживание автомобилей",
+   "phone": "+994 55 302 30 36",
+   "wa": "994553023036",
+   "address": "Mashin bazari, Badamdar şossesi, Bakı 1000, Азербайджан",
+   "rating": 5,
+   "reviews": 2,
+   "maps": "https://maps.google.com/?cid=7638884775287039888&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-29",
+   "loc": [
+    40.361669,
+    49.799356
+   ],
+   "hours": [
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ]
+   ],
+   "district": "Yasamal",
+   "near": "Baku Car Market",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJXTWaNNiHMEAR4xKYZIujZe8": {
+   "id": "ChIJXTWaNNiHMEAR4xKYZIujZe8",
+   "name": "Hippo Sushi",
+   "slug": "hippo-sushi-40ec",
+   "query": "доставка еды",
+   "city": "Bakı",
+   "category": "Доставка готовой еды",
+   "phone": "+994 55 633 31 11",
+   "wa": "994556333111",
+   "address": "küçəsi 33E Əcəmi Naxçıvani, Bakı, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=17250373766796022499&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-29",
+   "loc": [
+    40.415141,
+    49.839548
+   ],
+   "hours": [
+    [
+     660,
+     1380
+    ],
+    [
+     660,
+     1380
+    ],
+    [
+     660,
+     1380
+    ],
+    [
+     660,
+     1380
+    ],
+    [
+     660,
+     1380
+    ],
+    [
+     660,
+     1380
+    ],
+    [
+     660,
+     1380
+    ]
+   ],
+   "district": "Binəqədi",
+   "near": "World School",
+   "amen": [
+    "card",
+    "parking",
+    "delivery"
+   ],
+   "enriched": true
+  },
+  "ChIJM4vYCGp9MEARvGd1chIwpcE": {
+   "id": "ChIJM4vYCGp9MEARvGd1chIwpcE",
+   "name": "Art sushibaku",
+   "slug": "art-sushibaku-16fd",
+   "query": "доставка еды",
+   "city": "Bakı",
+   "category": "Доставка готовой еды",
+   "phone": "+994 51 470 05 00",
+   "wa": "994514700500",
+   "address": "9RHR+HPW, Баку, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=13953611876265191356&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-29",
+   "loc": [
+    40.378989,
+    49.841813
+   ],
+   "hours": [
+    [
+     720,
+     1380
+    ],
+    [
+     720,
+     1380
+    ],
+    [
+     720,
+     1380
+    ],
+    [
+     720,
+     1380
+    ],
+    [
+     720,
+     1380
+    ],
+    [
+     720,
+     1380
+    ],
+    [
+     720,
+     1380
+    ]
+   ],
+   "district": "Насиминский район",
+   "near": "School # 46",
+   "amen": [
+    "card",
+    "delivery",
+    "takeout"
+   ],
+   "enriched": true
+  },
+  "ChIJX67Za3djMEARJf4f2OApXpU": {
+   "id": "ChIJX67Za3djMEARJf4f2OApXpU",
+   "name": "Best Coffee",
+   "slug": "best-coffee-8735",
+   "query": "кафе",
+   "city": "Bakı",
+   "category": "Кофейня",
+   "phone": "+994 55 777 00 18",
+   "wa": "994557770018",
+   "address": "United City Hospital №13, Азербайджан",
+   "rating": 4.8,
+   "reviews": 13,
+   "maps": "https://maps.google.com/?cid=10763086205137452581&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-29",
+   "loc": [
+    40.421661,
+    49.994686
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Suraxanı",
+   "near": "13 nömrəli Birləşmiş Şəhər Xəstəxanası",
+   "amen": [],
+   "enriched": true
   }
  },
  "cursor": 20,
- "hunt_cursor": 948,
- "nearby_cursor": 2906
+ "hunt_cursor": 975,
+ "nearby_cursor": 2986
 }
