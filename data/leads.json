@@ -205597,9 +205597,64 @@
     "kids"
    ],
    "enriched": true
+  },
+  "ChIJ16kqjmx_MEARkc-UAzfcE1o": {
+   "id": "ChIJ16kqjmx_MEARkc-UAzfcE1o",
+   "name": "Milano mebel studio",
+   "slug": "milano-mebel-studio-9f94",
+   "query": "мебель на заказ",
+   "city": "Bakı",
+   "category": "Производитель",
+   "phone": "+994 55 638 75 98",
+   "wa": "994556387598",
+   "address": "9R45+9F4, Баку, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=6490773616812412817&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-29",
+   "loc": [
+    40.355894,
+    49.808713
+   ],
+   "hours": [
+    [
+     510,
+     1110
+    ],
+    [
+     510,
+     1110
+    ],
+    [
+     510,
+     1110
+    ],
+    [
+     510,
+     1110
+    ],
+    [
+     510,
+     1110
+    ],
+    [
+     510,
+     1110
+    ],
+    [
+     630,
+     1110
+    ]
+   ],
+   "district": "Ясамал",
+   "near": "Центральный ботанический сад",
+   "amen": [],
+   "enriched": true
   }
  },
- "cursor": 10,
+ "cursor": 20,
  "hunt_cursor": 948,
  "nearby_cursor": 2906
 }
