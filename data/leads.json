@@ -205880,9 +205880,232 @@
    "near": "13 nömrəli Birləşmiş Şəhər Xəstəxanası",
    "amen": [],
    "enriched": true
+  },
+  "ChIJYx5l8059MEARyuCKPJ37YWE": {
+   "id": "ChIJYx5l8059MEARyuCKPJ37YWE",
+   "name": "Басейн",
+   "slug": "baseyn-886c",
+   "query": "маникюр",
+   "city": "Bakı",
+   "category": "Маникюр и педикюр",
+   "phone": "",
+   "wa": "",
+   "address": "9RJG+9G3, Abilov M.M. Street, Bakı 1009, Азербайджан",
+   "rating": 5,
+   "reviews": 2,
+   "maps": "https://maps.google.com/?cid=7017166347164115146&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-30",
+   "loc": [
+    40.380877,
+    49.826294
+   ],
+   "hours": [
+    [
+     360,
+     1380
+    ],
+    [
+     360,
+     1380
+    ],
+    [
+     360,
+     1380
+    ],
+    [
+     360,
+     1380
+    ],
+    [
+     360,
+     1380
+    ],
+    [
+     360,
+     1380
+    ],
+    [
+     360,
+     1380
+    ]
+   ],
+   "district": "Yasamal",
+   "near": "31 nömrəli Tam Orta Məktəb, A. Ağaverdiyev adına",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJW5oWcv1jMEAREcNHoCSEdrc": {
+   "id": "ChIJW5oWcv1jMEAREcNHoCSEdrc",
+   "name": "DRIVE FITNESS",
+   "slug": "drive-fitness-3987",
+   "query": "фитнес клуб",
+   "city": "Bakı",
+   "category": "Фитнес-клуб",
+   "phone": "+994 70 240 08 72",
+   "wa": "994702400872",
+   "address": "72A Rüstəm Rüstəmov, Bakı, Азербайджан",
+   "rating": 5,
+   "reviews": 1,
+   "maps": "https://maps.google.com/?cid=13219899049035416337&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Instagram",
+   "site_url": "https://www.instagram.com/drivefitness_baku",
+   "added": "2026-12-30",
+   "loc": [
+    40.410378,
+    49.949342
+   ],
+   "hours": [
+    [
+     540,
+     1260
+    ],
+    [
+     540,
+     1260
+    ],
+    [
+     540,
+     1260
+    ],
+    [
+     540,
+     1260
+    ],
+    [
+     540,
+     1260
+    ],
+    [
+     540,
+     1260
+    ],
+    []
+   ],
+   "district": "Nizami rayonu",
+   "near": "220 Saylı Məktəb-Lisey",
+   "amen": [
+    "kids"
+   ],
+   "enriched": true
+  },
+  "ChIJVfTbd519MEARXYO8q5WUwEU": {
+   "id": "ChIJVfTbd519MEARXYO8q5WUwEU",
+   "name": "Automark_detailing",
+   "slug": "automark-detailing-e2da",
+   "query": "химчистка",
+   "city": "Bakı",
+   "category": "Прачечная",
+   "phone": "",
+   "wa": "",
+   "address": "184 Murtuza Muxtarov, Bakı 1122, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=5026180554697769821&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Instagram",
+   "site_url": "https://www.instagram.com/automark_detailing/",
+   "added": "2026-12-30",
+   "loc": [
+    40.384099,
+    49.827465
+   ],
+   "hours": [
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ]
+   ],
+   "district": "Yasamal",
+   "near": "Азербайджанский Государственный Экономический Университет",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJcSsmqLF9MEAREQNFpC_Ej_k": {
+   "id": "ChIJcSsmqLF9MEAREQNFpC_Ej_k",
+   "name": "The Royal Bistro",
+   "slug": "the-royal-bistro-3c9f",
+   "query": "доставка еды",
+   "city": "Bakı",
+   "category": "Ресторан пакистанской кухни",
+   "phone": "+994 55 577 73 30",
+   "wa": "994555777330",
+   "address": "60 Nizami St, Baku 1005, Азербайджан",
+   "rating": 4.8,
+   "reviews": 136,
+   "maps": "https://maps.google.com/?cid=17982807546012173073&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-30",
+   "loc": [
+    40.373116,
+    49.841458
+   ],
+   "hours": [
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ],
+    [
+     0,
+     1440
+    ]
+   ],
+   "district": "Sabayil",
+   "near": "Сад имени Хагани",
+   "amen": [],
+   "enriched": true
   }
  },
  "cursor": 10,
- "hunt_cursor": 975,
- "nearby_cursor": 2986
+ "hunt_cursor": 1002,
+ "nearby_cursor": 3066
 }
