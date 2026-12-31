@@ -206103,9 +206103,382 @@
    "near": "Сад имени Хагани",
    "amen": [],
    "enriched": true
+  },
+  "ChIJcSZbBT99MEARhyi321JTSpg": {
+   "id": "ChIJcSZbBT99MEARhyi321JTSpg",
+   "name": "KalMa Therapy",
+   "slug": "kalma-therapy-d493",
+   "query": "массаж",
+   "city": "Bakı",
+   "category": "Спа-массаж",
+   "phone": "+994 50 123 45 50",
+   "wa": "994501234550",
+   "address": "Altes Plaza, Bakı, Азербайджан",
+   "rating": 5,
+   "reviews": 10,
+   "maps": "https://maps.google.com/?cid=10973675057380272263&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-31",
+   "loc": [
+    40.36828,
+    49.821002
+   ],
+   "hours": [
+    [
+     660,
+     1380
+    ],
+    [
+     660,
+     1380
+    ],
+    [
+     660,
+     1380
+    ],
+    [
+     660,
+     1380
+    ],
+    [
+     660,
+     1380
+    ],
+    [
+     660,
+     1380
+    ],
+    [
+     660,
+     1380
+    ]
+   ],
+   "district": "Yasamal",
+   "near": "Megastore | Altes Plaza",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJ81TVVtSHMEARRfq5744kccM": {
+   "id": "ChIJ81TVVtSHMEARRfq5744kccM",
+   "name": "Forsaj Game Club (Yeni Yasamal)",
+   "slug": "forsaj-game-club-yeni-yasamal-060d",
+   "query": "детский центр",
+   "city": "Bakı",
+   "category": "Развлекательный центр",
+   "phone": "+994 70 910 50 90",
+   "wa": "994709105090",
+   "address": "28L Əsəd Əhmədov, Bakı 1070, Азербайджан",
+   "rating": 5,
+   "reviews": 91,
+   "maps": "https://maps.google.com/?cid=14083077706090150469&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Instagram",
+   "site_url": "http://instagram.com/forsaj.gameclub",
+   "added": "2026-12-31",
+   "loc": [
+    40.392097,
+    49.791318
+   ],
+   "hours": [
+    [
+     720,
+     1440
+    ],
+    [
+     720,
+     1440
+    ],
+    [
+     720,
+     1440
+    ],
+    [
+     720,
+     1440
+    ],
+    [
+     720,
+     1440
+    ],
+    [
+     720,
+     1440
+    ],
+    [
+     720,
+     1440
+    ]
+   ],
+   "district": "Yasamal",
+   "near": "Bravo",
+   "amen": [
+    "card",
+    "kids"
+   ],
+   "enriched": true
+  },
+  "ChIJVcWHzkJjMEAR-8FW-qzFy-Q": {
+   "id": "ChIJVcWHzkJjMEAR-8FW-qzFy-Q",
+   "name": "\"Neolit Hall\" şadlıq sarayı",
+   "slug": "neolit-hall-sadliq-sarayi-2d84",
+   "query": "свадебный салон",
+   "city": "Bakı",
+   "category": "Ресторан",
+   "phone": "+994 50 995 01 07",
+   "wa": "994509950107",
+   "address": "Баку, Азербайджан",
+   "rating": 4.6,
+   "reviews": 119,
+   "maps": "https://maps.google.com/?cid=16486488207644869115&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-31",
+   "loc": [
+    40.407327,
+    49.928463
+   ],
+   "hours": [
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ],
+    [
+     600,
+     1320
+    ]
+   ],
+   "district": "Низаминский район",
+   "near": "\"Алтун сарай\" (Золотой дворец) банкетный зал",
+   "amen": [
+    "card",
+    "parking",
+    "terrace",
+    "kids",
+    "reserve",
+    "wheelchair"
+   ],
+   "enriched": true
+  },
+  "ChIJ64a-fQB9MEARlCN0daDTPZ4": {
+   "id": "ChIJ64a-fQB9MEARlCN0daDTPZ4",
+   "name": "GRAND TOURİSMO",
+   "slug": "grand-touri-smo-3a67",
+   "query": "турагентство",
+   "city": "Bakı",
+   "category": "Турагентство",
+   "phone": "+994 55 380 70 70",
+   "wa": "994553807070",
+   "address": "175 Süleyman Rüstəm küçəsi, Bakı, Азербайджан",
+   "rating": 5,
+   "reviews": 2,
+   "maps": "https://maps.google.com/?cid=11402502517690737556&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-31",
+   "loc": [
+    40.392897,
+    49.839802
+   ],
+   "hours": [
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [],
+    []
+   ],
+   "district": "Nəsimi",
+   "near": "Referans Poliklinik Nəsimi filialı",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJO-eLHQi2d4ARx4SrVy3qq6s": {
+   "id": "ChIJO-eLHQi2d4ARx4SrVy3qq6s",
+   "name": "Leon Travel Baku",
+   "slug": "leon-travel-baku-fbb5",
+   "query": "турагентство",
+   "city": "Bakı",
+   "category": "Турагентство",
+   "phone": "+994 55 605 53 35",
+   "wa": "994556055335",
+   "address": "232 Ağa Nemətulla, Bakı 1052, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=12370238281968485575&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-31",
+   "loc": [
+    40.408327,
+    49.867896
+   ],
+   "hours": [
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1140
+    ],
+    [
+     600,
+     1020
+    ],
+    [
+     600,
+     900
+    ]
+   ],
+   "district": "Nərimanov",
+   "near": "School No. 45",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJSzN6HAB9MEAR7RZDMUDyhQ4": {
+   "id": "ChIJSzN6HAB9MEAR7RZDMUDyhQ4",
+   "name": "Baku dry clean",
+   "slug": "baku-dry-clean-e8eb",
+   "query": "химчистка",
+   "city": "Bakı",
+   "category": "Прачечная",
+   "phone": "",
+   "wa": "",
+   "address": "9VM9+H87, Баку, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=1046508845951817453&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-31",
+   "loc": [
+    40.383905,
+    49.868247
+   ],
+   "district": "Хатаинский район",
+   "near": "Хатаи",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJlZ4CfQ59MEARbkdO9vZyRYk": {
+   "id": "ChIJlZ4CfQ59MEARbkdO9vZyRYk",
+   "name": "Maaya Indian Restaurant",
+   "slug": "maaya-indian-restaurant-22cc",
+   "query": "кафе",
+   "city": "Bakı",
+   "category": "Ресторан северо-индийской кухни",
+   "phone": "+994 70 311 11 84",
+   "wa": "994703111184",
+   "address": "54 Neftçilər Prospekti, Bakı 1095, Азербайджан",
+   "rating": 4.7,
+   "reviews": 1279,
+   "maps": "https://maps.google.com/?cid=9891438561609009006&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2026-12-31",
+   "loc": [
+    40.374997,
+    49.862885
+   ],
+   "hours": [
+    [
+     720,
+     1320
+    ],
+    [
+     720,
+     1350
+    ],
+    [
+     720,
+     1350
+    ],
+    [
+     720,
+     1350
+    ],
+    [
+     720,
+     1350
+    ],
+    [
+     720,
+     1350
+    ],
+    [
+     720,
+     1350
+    ]
+   ],
+   "district": "Nəsimi",
+   "near": "Парк Порт Баку",
+   "amen": [
+    "card",
+    "parking",
+    "delivery",
+    "takeout",
+    "kids",
+    "reserve",
+    "wheelchair"
+   ],
+   "enriched": true
   }
  },
  "cursor": 20,
- "hunt_cursor": 1002,
- "nearby_cursor": 3066
+ "hunt_cursor": 1029,
+ "nearby_cursor": 3146
 }
