@@ -206476,9 +206476,361 @@
     "wheelchair"
    ],
    "enriched": true
+  },
+  "ChIJlUJIJ6CHMEARp7LAJVo2LW0": {
+   "id": "ChIJlUJIJ6CHMEARp7LAJVo2LW0",
+   "name": "Diler İnşaat",
+   "slug": "diler-i-nsaat-69bd",
+   "query": "ремонт квартир",
+   "city": "Bakı",
+   "category": "Услуги",
+   "phone": "+994 12 511 51 14",
+   "wa": "",
+   "address": "73A Moskva prospekti, Bakı, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=7867003884894466727&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2027-01-01",
+   "loc": [
+    40.408266,
+    49.803235
+   ],
+   "district": "Yasamal",
+   "near": "Meşə tipli park",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJ34-b6I99MEARaDB2O2fyrbo": {
+   "id": "ChIJ34-b6I99MEARaDB2O2fyrbo",
+   "name": "Xəngəland",
+   "slug": "xengeland-bba8",
+   "query": "доставка еды",
+   "city": "Bakı",
+   "category": "Ресторан восточноевропейской кухни",
+   "phone": "+994 55 572 07 97",
+   "wa": "994555720797",
+   "address": "88 Mehdi Hüseyn, Bakı 2000, Азербайджан",
+   "rating": 4.8,
+   "reviews": 2043,
+   "maps": "https://maps.google.com/?cid=13451674187218694248&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Instagram",
+   "site_url": "https://instagram.com/xengeland",
+   "added": "2027-01-01",
+   "loc": [
+    40.366345,
+    49.827926
+   ],
+   "hours": [
+    [
+     600,
+     1620
+    ],
+    [
+     600,
+     1620
+    ],
+    [
+     600,
+     1620
+    ],
+    [
+     600,
+     1620
+    ],
+    [
+     600,
+     1620
+    ],
+    [
+     600,
+     1620
+    ],
+    [
+     600,
+     1620
+    ]
+   ],
+   "district": "Səbail",
+   "near": "Академия государственного управления при президенте Азербайджанской Республики",
+   "amen": [
+    "card",
+    "parking",
+    "delivery",
+    "takeout",
+    "kids"
+   ],
+   "enriched": true
+  },
+  "ChIJof5pGZp9MEARI2O1kSjliiE": {
+   "id": "ChIJof5pGZp9MEARI2O1kSjliiE",
+   "name": "Nuxa Restorani",
+   "slug": "nuxa-restorani-da80",
+   "query": "доставка еды",
+   "city": "Bakı",
+   "category": "Ресторан ближневосточной кухни",
+   "phone": "+994 50 400 66 11",
+   "wa": "994504006611",
+   "address": "Məhəmməd Naxçıvani, Bakı, Азербайджан",
+   "rating": 4,
+   "reviews": 368,
+   "maps": "https://maps.google.com/?cid=2416996112443728675&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Instagram",
+   "site_url": "https://www.instagram.com/restaurantnuxa?igsh=ajR0cnAzZmw5Z2Nz",
+   "added": "2027-01-01",
+   "loc": [
+    40.38314,
+    49.826459
+   ],
+   "hours": [
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ]
+   ],
+   "district": "Yasamal",
+   "near": "31 nömrəli Tam Orta Məktəb, A. Ağaverdiyev adına",
+   "amen": [
+    "card",
+    "delivery",
+    "kids",
+    "reserve",
+    "breakfast"
+   ],
+   "enriched": true
+  },
+  "ChIJz7T-__ViMEARF0fjHB6PvE0": {
+   "id": "ChIJz7T-__ViMEARF0fjHB6PvE0",
+   "name": "Bio Med Clinic",
+   "slug": "bio-med-clinic-d960",
+   "query": "стоматологическая клиника",
+   "city": "Bakı",
+   "category": "Стоматологическая клиника",
+   "phone": "+994 55 272 31 31",
+   "wa": "994552723131",
+   "address": "46 Alif Hajiyev St, Baku, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=5601509396038502167&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2027-01-01",
+   "loc": [
+    40.419109,
+    49.933467
+   ],
+   "hours": [
+    [
+     0,
+     8640
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "district": "Nizami",
+   "near": "My Home Baku",
+   "amen": [
+    "card",
+    "wheelchair"
+   ],
+   "enriched": true
+  },
+  "ChIJq0pSPgB9MEARFrZXVPgYkxQ": {
+   "id": "ChIJq0pSPgB9MEARFrZXVPgYkxQ",
+   "name": "Barber Men Style",
+   "slug": "barber-men-style-232f",
+   "query": "барбершоп",
+   "city": "Bakı",
+   "category": "Мужская парикмахерская",
+   "phone": "+994 70 555 54 21",
+   "wa": "994705555421",
+   "address": "9RPX+696, Баку, Азербайджан",
+   "rating": 5,
+   "reviews": 5,
+   "maps": "https://maps.google.com/?cid=1482556157181015574&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "Instagram",
+   "site_url": "https://www.instagram.com/barber.men.style?igsh=MWNheTZraHVhZnU5Yw==",
+   "added": "2027-01-01",
+   "loc": [
+    40.385621,
+    49.848501
+   ],
+   "hours": [
+    [
+     570,
+     1200
+    ],
+    [
+     570,
+     1200
+    ],
+    [
+     570,
+     1200
+    ],
+    [
+     570,
+     1200
+    ],
+    [
+     570,
+     1200
+    ],
+    [
+     570,
+     1200
+    ],
+    [
+     570,
+     1200
+    ]
+   ],
+   "district": "Нариманов",
+   "near": "Средняя школа №35",
+   "amen": [
+    "card",
+    "kids"
+   ],
+   "enriched": true
+  },
+  "ChIJueKGR9CJMEARlS35DDja2EA": {
+   "id": "ChIJueKGR9CJMEARlS35DDja2EA",
+   "name": "Avto Drive",
+   "slug": "avto-drive-05c0",
+   "query": "шиномонтаж",
+   "city": "Bakı",
+   "category": "Ремонт и обслуживание автомобилей",
+   "phone": "+994 50 202 15 12",
+   "wa": "994502021512",
+   "address": "Bileceri boksol yolu, CRRR+8CC, Bakı, Азербайджан",
+   "rating": 5,
+   "reviews": 1,
+   "maps": "https://maps.google.com/?cid=4672724547667570069&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2027-01-01",
+   "loc": [
+    40.440812,
+    49.841062
+   ],
+   "hours": [
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ]
+   ],
+   "district": "Binəqədi",
+   "near": "Baksol yolu",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJq5hk3L19MEARDSkougIQ4hU": {
+   "id": "ChIJq5hk3L19MEARDSkougIQ4hU",
+   "name": "Stomatoloq",
+   "slug": "stomatoloq-5844",
+   "query": "стоматология",
+   "city": "Bakı",
+   "category": "Стоматолог",
+   "phone": "",
+   "wa": "",
+   "address": "8 Alovsat Abdulrahimov, Baku, Азербайджан",
+   "rating": 5,
+   "reviews": 1,
+   "maps": "https://maps.google.com/?cid=1576840423432268045&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2027-01-01",
+   "loc": [
+    40.404351,
+    49.851085
+   ],
+   "district": "Narimanov",
+   "near": "Atatürk Park",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJrRBrdgB_MEARZa_001eohfk": {
+   "id": "ChIJrRBrdgB_MEARZa_001eohfk",
+   "name": "Avtoyuma Moyka",
+   "slug": "avtoyuma-moyka-60d4",
+   "query": "автомойка",
+   "city": "Bakı",
+   "category": "Автомойка",
+   "phone": "",
+   "wa": "",
+   "address": "8QVR+592, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=17979962182518222693&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2027-01-01",
+   "loc": [
+    40.342893,
+    49.790881
+   ],
+   "district": "Гарадагский район",
+   "near": "LAÇIN RAYON İMANLAR KƏND TAM ORTA MƏKTƏB",
+   "amen": [],
+   "enriched": true
   }
  },
  "cursor": 10,
- "hunt_cursor": 1029,
- "nearby_cursor": 3146
+ "hunt_cursor": 1057,
+ "nearby_cursor": 3226
 }
