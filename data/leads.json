@@ -206828,9 +206828,204 @@
    "near": "LAÇIN RAYON İMANLAR KƏND TAM ORTA MƏKTƏB",
    "amen": [],
    "enriched": true
+  },
+  "ChIJ68XIoU9lMEARcCSBbqwire0": {
+   "id": "ChIJ68XIoU9lMEARcCSBbqwire0",
+   "name": "Ozan",
+   "slug": "ozan-0f49",
+   "query": "кафе",
+   "city": "Bakı",
+   "category": "Ресторан ближневосточной кухни",
+   "phone": "+994 55 743 40 32",
+   "wa": "994557434032",
+   "address": "9XF9+8MC, Баку, Азербайджан",
+   "rating": 4.6,
+   "reviews": 124,
+   "maps": "https://maps.google.com/?cid=17126383081943540848&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2027-01-02",
+   "loc": [
+    40.373317,
+    49.969156
+   ],
+   "hours": [
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ],
+    [
+     540,
+     1440
+    ]
+   ],
+   "district": "",
+   "near": "\"Venesiya\" şadlıq sarayı",
+   "amen": [
+    "card",
+    "parking",
+    "takeout",
+    "terrace",
+    "reserve"
+   ],
+   "enriched": true
+  },
+  "ChIJE0CUzt99MEARBN4QvELOves": {
+   "id": "ChIJE0CUzt99MEARBN4QvELOves",
+   "name": "Speed Queen Laundry- Agna Quru Tamizlama",
+   "slug": "speed-queen-laundry-agna-quru-tamizlama-30ff",
+   "query": "химчистка",
+   "city": "Bakı",
+   "category": "Прачечная",
+   "phone": "",
+   "wa": "",
+   "address": "24a Səməd Vurğun, Bakı 1000, Азербайджан",
+   "rating": 3.8,
+   "reviews": 121,
+   "maps": "https://maps.google.com/?cid=16986960155529764356&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2027-01-02",
+   "loc": [
+    40.372546,
+    49.842678
+   ],
+   "hours": [
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     540,
+     1200
+    ]
+   ],
+   "district": "Səbail",
+   "near": "Sahil",
+   "amen": [],
+   "enriched": true
+  },
+  "ChIJPYslr219MEARLCBpJ551uYw": {
+   "id": "ChIJPYslr219MEARLCBpJ551uYw",
+   "name": "Baku Travel And Tours",
+   "slug": "baku-travel-and-tours-09f9",
+   "query": "турагентство",
+   "city": "Bakı",
+   "category": "Турагентство",
+   "phone": "+994 50 809 92 05",
+   "wa": "994508099205",
+   "address": "9RCV+9GX, Баку, Азербайджан",
+   "rating": 5,
+   "reviews": 2,
+   "maps": "https://maps.google.com/?cid=10140265358127865900&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2027-01-02",
+   "loc": [
+    40.370977,
+    49.843857
+   ],
+   "hours": [
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    [
+     540,
+     1080
+    ],
+    []
+   ],
+   "district": "Сабаиль",
+   "near": "Sahil",
+   "amen": [
+    "card"
+   ],
+   "enriched": true
+  },
+  "ChIJMyRtVQCLMEARIiety1RZwCA": {
+   "id": "ChIJMyRtVQCLMEARIiety1RZwCA",
+   "name": "Məhəllə çayxana",
+   "slug": "mehelle-cayxana-9049",
+   "query": "кафе",
+   "city": "Bakı",
+   "category": "Кофейня",
+   "phone": "",
+   "wa": "",
+   "address": "FWGV+4WF, 15 Zabrat Hwy, Zabrat, Азербайджан",
+   "rating": "",
+   "reviews": 0,
+   "maps": "https://maps.google.com/?cid=2359984425471387426&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+   "site": "нет",
+   "site_url": "",
+   "added": "2027-01-02",
+   "loc": [
+    40.4752,
+    49.94467
+   ],
+   "district": "",
+   "near": "192 Saylı Tam Orta Məktəb",
+   "amen": [],
+   "enriched": true
   }
  },
  "cursor": 20,
- "hunt_cursor": 1057,
- "nearby_cursor": 3226
+ "hunt_cursor": 1084,
+ "nearby_cursor": 3306
 }
